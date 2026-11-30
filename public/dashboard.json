@@ -3,18 +3,18 @@
     "지수 일별 변동과 섹터 자금유입을 KRX EOD 데이터 기준으로 산출했습니다.",
     "섹터 분류는 사용자 정의 17개 그룹이며, 점수는 종목별 가격강도/거래대금/RSI 를 합산한 0~100 척도입니다."
   ],
-  "as_of": "2026-11-27T15:30:00+09:00",
+  "as_of": "2026-11-30T15:30:00+09:00",
   "foreign_institution_shift": [
     {
-      "change1d": 7.69,
-      "rs5d": 29.04,
+      "change1d": 5.05,
+      "rs5d": 27.88,
       "scores": {
         "breadth": 100.0,
-        "catalyst": 77.78,
-        "fatigue": 43.74,
-        "flow": 97.34,
-        "rs": 90.37,
-        "total": 72.66
+        "catalyst": 70.0,
+        "fatigue": 39.18,
+        "flow": 96.31,
+        "rs": 90.6,
+        "total": 72.38
       },
       "sector": {
         "id": "robotics",
@@ -22,19 +22,19 @@
         "shortName": "로보틱스"
       },
       "state": "expanding",
-      "tradingValue": 907812536200,
-      "tradingValueChangePct": 96.24
+      "tradingValue": 961526094520,
+      "tradingValueChangePct": 90.53
     },
     {
-      "change1d": 9.24,
-      "rs5d": 16.2,
+      "change1d": 10.25,
+      "rs5d": 24.18,
       "scores": {
         "breadth": 100.0,
-        "catalyst": 57.14,
-        "fatigue": 36.06,
-        "flow": 89.04,
-        "rs": 82.06,
-        "total": 67.18
+        "catalyst": 71.43,
+        "fatigue": 43.27,
+        "flow": 93.62,
+        "rs": 88.26,
+        "total": 70.53
       },
       "sector": {
         "id": "comm_equip",
@@ -42,39 +42,19 @@
         "shortName": "통신장비"
       },
       "state": "expanding",
-      "tradingValue": 235975313660,
-      "tradingValueChangePct": 21.72
+      "tradingValue": 248191672280,
+      "tradingValueChangePct": 24.03
     },
     {
-      "change1d": 1.24,
-      "rs5d": 14.04,
+      "change1d": 6.12,
+      "rs5d": 30.81,
       "scores": {
-        "breadth": 66.67,
-        "catalyst": 33.33,
-        "fatigue": 0.0,
-        "flow": 86.71,
-        "rs": 79.73,
-        "total": 62.26
-      },
-      "sector": {
-        "id": "paper",
-        "name": "종이",
-        "shortName": "종이"
-      },
-      "state": "expanding",
-      "tradingValue": 9292992192,
-      "tradingValueChangePct": 38.08
-    },
-    {
-      "change1d": 9.29,
-      "rs5d": 18.38,
-      "scores": {
-        "breadth": 87.5,
-        "catalyst": 75.0,
-        "fatigue": 36.7,
-        "flow": 85.71,
-        "rs": 74.42,
-        "total": 63.25
+        "breadth": 100.0,
+        "catalyst": 71.43,
+        "fatigue": 52.25,
+        "flow": 92.28,
+        "rs": 83.22,
+        "total": 67.34
       },
       "sector": {
         "id": "securities",
@@ -82,19 +62,39 @@
         "shortName": "증권"
       },
       "state": "expanding",
-      "tradingValue": 359811603600,
-      "tradingValueChangePct": 132.24
+      "tradingValue": 487231606300,
+      "tradingValueChangePct": 192.19
     },
     {
-      "change1d": -4.61,
-      "rs5d": 8.74,
+      "change1d": 0.63,
+      "rs5d": 7.56,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 66.67,
+        "fatigue": 18.96,
+        "flow": 88.26,
+        "rs": 76.85,
+        "total": 68.94
+      },
+      "sector": {
+        "id": "fintech",
+        "name": "핀테크",
+        "shortName": "핀테크"
+      },
+      "state": "expanding",
+      "tradingValue": 58450222050,
+      "tradingValueChangePct": 162.62
+    },
+    {
+      "change1d": -0.82,
+      "rs5d": 7.14,
       "scores": {
         "breadth": 80.0,
         "catalyst": 40.0,
-        "fatigue": 51.63,
-        "flow": 84.72,
-        "rs": 86.71,
-        "total": 59.45
+        "fatigue": 42.45,
+        "flow": 86.24,
+        "rs": 83.56,
+        "total": 60.26
       },
       "sector": {
         "id": "cosmetics",
@@ -102,48 +102,28 @@
         "shortName": "화장품"
       },
       "state": "expanding",
-      "tradingValue": 167372727800,
-      "tradingValueChangePct": 50.42
+      "tradingValue": 168018820800,
+      "tradingValueChangePct": 44.64
     }
   ],
   "market_session": "closed",
   "market_summary": {
-    "kosdaq_change_pct": 8.13,
-    "kosdaq_value": 708.99,
-    "kospi_change_pct": 4.34,
-    "kospi_value": 4915.68
+    "kosdaq_change_pct": 3.89,
+    "kosdaq_value": 736.55,
+    "kospi_change_pct": 6.21,
+    "kospi_value": 5221.17
   },
   "money_flow_sectors": [
     {
-      "change1d": 1.61,
-      "rs5d": 2.41,
+      "change1d": 6.12,
+      "rs5d": 30.81,
       "scores": {
-        "breadth": 60.0,
-        "catalyst": 20.0,
-        "fatigue": 0.0,
-        "flow": 81.06,
-        "rs": 55.48,
-        "total": 50.91
-      },
-      "sector": {
-        "id": "cement",
-        "name": "시멘트",
-        "shortName": "시멘트"
-      },
-      "state": "neutral",
-      "tradingValue": 23831784030,
-      "tradingValueChangePct": 263.99
-    },
-    {
-      "change1d": 9.29,
-      "rs5d": 18.38,
-      "scores": {
-        "breadth": 87.5,
-        "catalyst": 75.0,
-        "fatigue": 36.7,
-        "flow": 85.71,
-        "rs": 74.42,
-        "total": 63.25
+        "breadth": 100.0,
+        "catalyst": 71.43,
+        "fatigue": 52.25,
+        "flow": 92.28,
+        "rs": 83.22,
+        "total": 67.34
       },
       "sector": {
         "id": "securities",
@@ -151,265 +131,205 @@
         "shortName": "증권"
       },
       "state": "expanding",
-      "tradingValue": 359811603600,
-      "tradingValueChangePct": 132.24
+      "tradingValue": 487231606300,
+      "tradingValueChangePct": 192.19
     },
     {
-      "change1d": 3.87,
-      "rs5d": 15.67,
-      "scores": {
-        "breadth": 80.0,
-        "catalyst": 40.0,
-        "fatigue": 15.59,
-        "flow": 79.07,
-        "rs": 74.09,
-        "total": 59.65
-      },
-      "sector": {
-        "id": "security",
-        "name": "보안",
-        "shortName": "보안"
-      },
-      "state": "expanding",
-      "tradingValue": 261810912900,
-      "tradingValueChangePct": 116.04
-    },
-    {
-      "change1d": 7.69,
-      "rs5d": 29.04,
+      "change1d": 0.63,
+      "rs5d": 7.56,
       "scores": {
         "breadth": 100.0,
-        "catalyst": 77.78,
-        "fatigue": 43.74,
-        "flow": 97.34,
-        "rs": 90.37,
-        "total": 72.66
+        "catalyst": 66.67,
+        "fatigue": 18.96,
+        "flow": 88.26,
+        "rs": 76.85,
+        "total": 68.94
       },
       "sector": {
-        "id": "robotics",
-        "name": "로보틱스",
-        "shortName": "로보틱스"
+        "id": "fintech",
+        "name": "핀테크",
+        "shortName": "핀테크"
       },
       "state": "expanding",
-      "tradingValue": 907812536200,
-      "tradingValueChangePct": 96.24
+      "tradingValue": 58450222050,
+      "tradingValueChangePct": 162.62
     },
     {
-      "change1d": -4.61,
-      "rs5d": 8.74,
+      "change1d": 2.42,
+      "rs5d": 5.35,
       "scores": {
-        "breadth": 80.0,
-        "catalyst": 40.0,
-        "fatigue": 51.63,
-        "flow": 84.72,
-        "rs": 86.71,
-        "total": 59.45
-      },
-      "sector": {
-        "id": "cosmetics",
-        "name": "화장품",
-        "shortName": "화장품"
-      },
-      "state": "expanding",
-      "tradingValue": 167372727800,
-      "tradingValueChangePct": 50.42
-    }
-  ],
-  "source": "pykrx",
-  "stale": false,
-  "top_sectors": [
-    {
-      "change1d": 7.69,
-      "rs5d": 29.04,
-      "scores": {
-        "breadth": 100.0,
-        "catalyst": 77.78,
-        "fatigue": 43.74,
-        "flow": 97.34,
-        "rs": 90.37,
-        "total": 72.66
-      },
-      "sector": {
-        "id": "robotics",
-        "name": "로보틱스",
-        "shortName": "로보틱스"
-      },
-      "state": "expanding",
-      "tradingValue": 907812536200,
-      "tradingValueChangePct": 96.24
-    },
-    {
-      "change1d": 9.24,
-      "rs5d": 16.2,
-      "scores": {
-        "breadth": 100.0,
-        "catalyst": 57.14,
-        "fatigue": 36.06,
-        "flow": 89.04,
-        "rs": 82.06,
-        "total": 67.18
-      },
-      "sector": {
-        "id": "comm_equip",
-        "name": "통신장비",
-        "shortName": "통신장비"
-      },
-      "state": "expanding",
-      "tradingValue": 235975313660,
-      "tradingValueChangePct": 21.72
-    },
-    {
-      "change1d": 7.82,
-      "rs5d": 13.73,
-      "scores": {
-        "breadth": 95.24,
-        "catalyst": 38.1,
-        "fatigue": 21.95,
-        "flow": 74.09,
-        "rs": 84.72,
-        "total": 63.5
-      },
-      "sector": {
-        "id": "bio",
-        "name": "바이오",
-        "shortName": "바이오"
-      },
-      "state": "expanding",
-      "tradingValue": 787011057150,
-      "tradingValueChangePct": 32.31
-    },
-    {
-      "change1d": 9.29,
-      "rs5d": 18.38,
-      "scores": {
-        "breadth": 87.5,
-        "catalyst": 75.0,
-        "fatigue": 36.7,
-        "flow": 85.71,
-        "rs": 74.42,
-        "total": 63.25
-      },
-      "sector": {
-        "id": "securities",
-        "name": "증권",
-        "shortName": "증권"
-      },
-      "state": "expanding",
-      "tradingValue": 359811603600,
-      "tradingValueChangePct": 132.24
-    },
-    {
-      "change1d": 1.24,
-      "rs5d": 14.04,
-      "scores": {
-        "breadth": 66.67,
-        "catalyst": 33.33,
+        "breadth": 92.86,
+        "catalyst": 64.29,
         "fatigue": 0.0,
-        "flow": 86.71,
-        "rs": 79.73,
-        "total": 62.26
-      },
-      "sector": {
-        "id": "paper",
-        "name": "종이",
-        "shortName": "종이"
-      },
-      "state": "expanding",
-      "tradingValue": 9292992192,
-      "tradingValueChangePct": 38.08
-    }
-  ],
-  "weak_sectors": [
-    {
-      "change1d": 0.86,
-      "rs5d": -1.35,
-      "scores": {
-        "breadth": 23.08,
-        "catalyst": 0.0,
-        "fatigue": 0.0,
-        "flow": 34.55,
-        "rs": 31.56,
-        "total": 22.72
+        "flow": 60.07,
+        "rs": 45.97,
+        "total": 53.81
       },
       "sector": {
         "id": "finance",
         "name": "금융",
         "shortName": "금융"
       },
-      "state": "watch",
-      "tradingValue": 430812113230,
-      "tradingValueChangePct": -27.83
-    },
-    {
-      "change1d": 1.29,
-      "rs5d": -1.46,
-      "scores": {
-        "breadth": 33.33,
-        "catalyst": 0.0,
-        "fatigue": 0.0,
-        "flow": 48.17,
-        "rs": 16.28,
-        "total": 23.59
-      },
-      "sector": {
-        "id": "furniture",
-        "name": "가구인테리어",
-        "shortName": "가구"
-      },
       "state": "neutral",
-      "tradingValue": 1176720820,
-      "tradingValueChangePct": -34.07
+      "tradingValue": 1347280817775,
+      "tradingValueChangePct": 110.02
     },
     {
-      "change1d": -0.66,
-      "rs5d": -3.14,
-      "scores": {
-        "breadth": 0.0,
-        "catalyst": 0.0,
-        "fatigue": 0.0,
-        "flow": 42.19,
-        "rs": 49.17,
-        "total": 25.3
-      },
-      "sector": {
-        "id": "telecom",
-        "name": "통신",
-        "shortName": "통신"
-      },
-      "state": "neutral",
-      "tradingValue": 89919640320,
-      "tradingValueChangePct": -30.05
-    },
-    {
-      "change1d": 3.41,
-      "rs5d": 2.76,
+      "change1d": 2.3,
+      "rs5d": 10.68,
       "scores": {
         "breadth": 100.0,
-        "catalyst": 0.0,
-        "fatigue": 0.0,
-        "flow": 12.29,
-        "rs": 8.97,
-        "total": 25.76
+        "catalyst": 33.33,
+        "fatigue": 21.71,
+        "flow": 73.83,
+        "rs": 60.07,
+        "total": 56.55
       },
       "sector": {
-        "id": "oil",
-        "name": "정유",
-        "shortName": "정유"
+        "id": "home_appliance",
+        "name": "가전",
+        "shortName": "가전"
       },
-      "state": "watch",
-      "tradingValue": 58676071060,
-      "tradingValueChangePct": -41.13
+      "state": "neutral",
+      "tradingValue": 216643994050,
+      "tradingValueChangePct": 98.68
     },
     {
-      "change1d": -2.06,
-      "rs5d": -4.71,
+      "change1d": 5.05,
+      "rs5d": 27.88,
       "scores": {
-        "breadth": 20.0,
-        "catalyst": 20.0,
-        "fatigue": 17.17,
-        "flow": 8.97,
-        "rs": 71.1,
-        "total": 27.0
+        "breadth": 100.0,
+        "catalyst": 70.0,
+        "fatigue": 39.18,
+        "flow": 96.31,
+        "rs": 90.6,
+        "total": 72.38
+      },
+      "sector": {
+        "id": "robotics",
+        "name": "로보틱스",
+        "shortName": "로보틱스"
+      },
+      "state": "expanding",
+      "tradingValue": 961526094520,
+      "tradingValueChangePct": 90.53
+    }
+  ],
+  "source": "pykrx",
+  "stale": false,
+  "top_sectors": [
+    {
+      "change1d": 5.05,
+      "rs5d": 27.88,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 70.0,
+        "fatigue": 39.18,
+        "flow": 96.31,
+        "rs": 90.6,
+        "total": 72.38
+      },
+      "sector": {
+        "id": "robotics",
+        "name": "로보틱스",
+        "shortName": "로보틱스"
+      },
+      "state": "expanding",
+      "tradingValue": 961526094520,
+      "tradingValueChangePct": 90.53
+    },
+    {
+      "change1d": 10.25,
+      "rs5d": 24.18,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 71.43,
+        "fatigue": 43.27,
+        "flow": 93.62,
+        "rs": 88.26,
+        "total": 70.53
+      },
+      "sector": {
+        "id": "comm_equip",
+        "name": "통신장비",
+        "shortName": "통신장비"
+      },
+      "state": "expanding",
+      "tradingValue": 248191672280,
+      "tradingValueChangePct": 24.03
+    },
+    {
+      "change1d": 0.63,
+      "rs5d": 7.56,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 66.67,
+        "fatigue": 18.96,
+        "flow": 88.26,
+        "rs": 76.85,
+        "total": 68.94
+      },
+      "sector": {
+        "id": "fintech",
+        "name": "핀테크",
+        "shortName": "핀테크"
+      },
+      "state": "expanding",
+      "tradingValue": 58450222050,
+      "tradingValueChangePct": 162.62
+    },
+    {
+      "change1d": 6.12,
+      "rs5d": 30.81,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 71.43,
+        "fatigue": 52.25,
+        "flow": 92.28,
+        "rs": 83.22,
+        "total": 67.34
+      },
+      "sector": {
+        "id": "securities",
+        "name": "증권",
+        "shortName": "증권"
+      },
+      "state": "expanding",
+      "tradingValue": 487231606300,
+      "tradingValueChangePct": 192.19
+    },
+    {
+      "change1d": 2.95,
+      "rs5d": 14.37,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 70.0,
+        "fatigue": 12.58,
+        "flow": 80.87,
+        "rs": 68.46,
+        "total": 65.87
+      },
+      "sector": {
+        "id": "auto",
+        "name": "자동차",
+        "shortName": "자동차"
+      },
+      "state": "expanding",
+      "tradingValue": 686557791485,
+      "tradingValueChangePct": 58.52
+    }
+  ],
+  "weak_sectors": [
+    {
+      "change1d": 0.99,
+      "rs5d": -1.0,
+      "scores": {
+        "breadth": 25.0,
+        "catalyst": 0.0,
+        "fatigue": 34.43,
+        "flow": 12.75,
+        "rs": 65.1,
+        "total": 22.55
       },
       "sector": {
         "id": "department",
@@ -417,8 +337,88 @@
         "shortName": "백화점"
       },
       "state": "neutral",
-      "tradingValue": 56573260000,
-      "tradingValueChangePct": 16.25
+      "tradingValue": 41419053400,
+      "tradingValueChangePct": 10.63
+    },
+    {
+      "change1d": 0.71,
+      "rs5d": 7.84,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 0.0,
+        "fatigue": 0.0,
+        "flow": 14.77,
+        "rs": 7.05,
+        "total": 25.81
+      },
+      "sector": {
+        "id": "oil",
+        "name": "정유",
+        "shortName": "정유"
+      },
+      "state": "watch",
+      "tradingValue": 94759489960,
+      "tradingValueChangePct": -2.6
+    },
+    {
+      "change1d": 5.52,
+      "rs5d": 17.38,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 0.0,
+        "fatigue": 0.0,
+        "flow": 3.02,
+        "rs": 21.81,
+        "total": 27.3
+      },
+      "sector": {
+        "id": "solar",
+        "name": "태양광",
+        "shortName": "태양광"
+      },
+      "state": "watch",
+      "tradingValue": 99470833240,
+      "tradingValueChangePct": -56.4
+    },
+    {
+      "change1d": 1.91,
+      "rs5d": 4.17,
+      "scores": {
+        "breadth": 75.0,
+        "catalyst": 0.0,
+        "fatigue": 0.0,
+        "flow": 7.38,
+        "rs": 38.93,
+        "total": 28.52
+      },
+      "sector": {
+        "id": "agri_livestock",
+        "name": "농축산",
+        "shortName": "농축산"
+      },
+      "state": "neutral",
+      "tradingValue": 164667390,
+      "tradingValueChangePct": -56.64
+    },
+    {
+      "change1d": 5.71,
+      "rs5d": 13.86,
+      "scores": {
+        "breadth": 100.0,
+        "catalyst": 16.67,
+        "fatigue": 0.0,
+        "flow": 22.82,
+        "rs": 18.79,
+        "total": 33.01
+      },
+      "sector": {
+        "id": "nuclear",
+        "name": "원전",
+        "shortName": "원전"
+      },
+      "state": "watch",
+      "tradingValue": 243209781440,
+      "tradingValueChangePct": 22.99
     }
   ]
 }
