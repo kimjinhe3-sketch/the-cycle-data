@@ -15,40 +15,23 @@
         },
         "120": {
           "co_movement": [],
-          "lag_10d": [
-            {
-              "best_lag": 10,
-              "correlation": 0.297,
-              "hit_rate": 0.5,
-              "n_signals": 26,
-              "sector_id": "cement",
-              "sector_name": "시멘트"
-            }
-          ],
+          "lag_10d": [],
           "lag_5d": [
             {
               "best_lag": 5,
-              "correlation": -0.303,
-              "hit_rate": 0.074,
-              "n_signals": 27,
-              "sector_id": "solar",
-              "sector_name": "태양광"
-            },
-            {
-              "best_lag": 5,
-              "correlation": -0.332,
-              "hit_rate": 0.0,
-              "n_signals": 27,
-              "sector_id": "defense",
-              "sector_name": "방산"
-            },
-            {
-              "best_lag": 5,
-              "correlation": -0.349,
-              "hit_rate": 0.148,
+              "correlation": -0.22,
+              "hit_rate": 0.111,
               "n_signals": 27,
               "sector_id": "wind",
               "sector_name": "풍력"
+            },
+            {
+              "best_lag": 5,
+              "correlation": -0.275,
+              "hit_rate": 0.185,
+              "n_signals": 27,
+              "sector_id": "ess",
+              "sector_name": "ESS"
             }
           ],
           "n_observations": 120
@@ -62,29 +45,35 @@
         "30": {
           "co_movement": [
             {
-              "correlation": 0.778,
-              "sector_id": "memory_semi",
-              "sector_name": "메모리반도체"
-            },
-            {
-              "correlation": 0.751,
-              "sector_id": "ai",
-              "sector_name": "AI"
-            },
-            {
-              "correlation": 0.693,
-              "sector_id": "power_equip",
-              "sector_name": "전력기기"
+              "correlation": 0.656,
+              "sector_id": "cable",
+              "sector_name": "케이블"
             }
           ],
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": 0.553,
+              "correlation": 0.563,
               "hit_rate": 0.333,
               "n_signals": 3,
-              "sector_id": "cement",
-              "sector_name": "시멘트"
+              "sector_id": "real_estate",
+              "sector_name": "리츠"
+            },
+            {
+              "best_lag": 10,
+              "correlation": -0.609,
+              "hit_rate": 0.0,
+              "n_signals": 3,
+              "sector_id": "display",
+              "sector_name": "디스플레이"
+            },
+            {
+              "best_lag": 10,
+              "correlation": -0.611,
+              "hit_rate": 0.0,
+              "n_signals": 3,
+              "sector_id": "cable",
+              "sector_name": "케이블"
             }
           ],
           "lag_5d": [],
@@ -101,29 +90,29 @@
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": 0.422,
-              "hit_rate": 0.5,
-              "n_signals": 10,
-              "sector_id": "cement",
-              "sector_name": "시멘트"
+              "correlation": 0.377,
+              "hit_rate": 0.727,
+              "n_signals": 11,
+              "sector_id": "cosmetics",
+              "sector_name": "화장품"
             }
           ],
           "lag_5d": [
             {
               "best_lag": 5,
-              "correlation": -0.368,
-              "hit_rate": 0.083,
+              "correlation": 0.369,
+              "hit_rate": 0.5,
               "n_signals": 12,
-              "sector_id": "oil",
-              "sector_name": "정유"
+              "sector_id": "furniture",
+              "sector_name": "가구인테리어"
             }
           ],
           "n_observations": 60
         }
       },
-      "sector_id": "cable",
-      "sector_name": "케이블",
-      "today_score": 76.28
+      "sector_id": "power_equip",
+      "sector_name": "전력기기",
+      "today_score": 76.09
     },
     {
       "confidence_note": "과거 패턴 기반 가능성 표시. 미래를 보장하지 않습니다.",
@@ -144,19 +133,27 @@
           "lag_5d": [
             {
               "best_lag": 5,
-              "correlation": -0.235,
-              "hit_rate": 0.111,
+              "correlation": -0.29,
+              "hit_rate": 0.0,
               "n_signals": 27,
-              "sector_id": "wind",
-              "sector_name": "풍력"
+              "sector_id": "nuclear",
+              "sector_name": "원전"
             },
             {
               "best_lag": 5,
-              "correlation": -0.274,
-              "hit_rate": 0.185,
+              "correlation": -0.31,
+              "hit_rate": 0.074,
               "n_signals": 27,
-              "sector_id": "ess",
-              "sector_name": "ESS"
+              "sector_id": "solar",
+              "sector_name": "태양광"
+            },
+            {
+              "best_lag": 5,
+              "correlation": -0.33,
+              "hit_rate": 0.0,
+              "n_signals": 27,
+              "sector_id": "defense",
+              "sector_name": "방산"
             }
           ],
           "n_observations": 120
@@ -170,29 +167,22 @@
         "30": {
           "co_movement": [
             {
-              "correlation": 0.693,
-              "sector_id": "cable",
-              "sector_name": "케이블"
-            }
-          ],
-          "lag_10d": [
-            {
-              "best_lag": 10,
-              "correlation": -0.546,
-              "hit_rate": 0.0,
-              "n_signals": 3,
+              "correlation": 0.735,
               "sector_id": "ai",
               "sector_name": "AI"
             },
             {
-              "best_lag": 10,
-              "correlation": -0.598,
-              "hit_rate": 0.0,
-              "n_signals": 3,
-              "sector_id": "cable",
-              "sector_name": "케이블"
+              "correlation": 0.718,
+              "sector_id": "memory_semi",
+              "sector_name": "메모리반도체"
+            },
+            {
+              "correlation": 0.656,
+              "sector_id": "power_equip",
+              "sector_name": "전력기기"
             }
           ],
+          "lag_10d": [],
           "lag_5d": [],
           "n_observations": 30
         },
@@ -207,37 +197,29 @@
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": 0.324,
-              "hit_rate": 0.636,
+              "correlation": 0.411,
+              "hit_rate": 0.455,
               "n_signals": 11,
-              "sector_id": "cosmetics",
-              "sector_name": "화장품"
-            },
-            {
-              "best_lag": 10,
-              "correlation": -0.331,
-              "hit_rate": 0.0,
-              "n_signals": 11,
-              "sector_id": "cable",
-              "sector_name": "케이블"
+              "sector_id": "cement",
+              "sector_name": "시멘트"
             }
           ],
           "lag_5d": [
             {
               "best_lag": 5,
-              "correlation": 0.342,
-              "hit_rate": 0.5,
+              "correlation": -0.327,
+              "hit_rate": 0.083,
               "n_signals": 12,
-              "sector_id": "furniture",
-              "sector_name": "가구인테리어"
+              "sector_id": "oil",
+              "sector_name": "정유"
             }
           ],
           "n_observations": 60
         }
       },
-      "sector_id": "power_equip",
-      "sector_name": "전력기기",
-      "today_score": 74.49
+      "sector_id": "cable",
+      "sector_name": "케이블",
+      "today_score": 71.12
     },
     {
       "confidence_note": "과거 패턴 기반 가능성 표시. 미래를 보장하지 않습니다.",
@@ -259,18 +241,18 @@
             {
               "best_lag": 5,
               "correlation": -0.251,
-              "hit_rate": 0.074,
-              "n_signals": 27,
-              "sector_id": "lng",
-              "sector_name": "LNG에너지"
+              "hit_rate": 0.143,
+              "n_signals": 28,
+              "sector_id": "construction",
+              "sector_name": "건설"
             },
             {
               "best_lag": 5,
-              "correlation": -0.256,
-              "hit_rate": 0.074,
-              "n_signals": 27,
-              "sector_id": "nuclear",
-              "sector_name": "원전"
+              "correlation": -0.262,
+              "hit_rate": 0.071,
+              "n_signals": 28,
+              "sector_id": "lng",
+              "sector_name": "LNG에너지"
             }
           ],
           "n_observations": 120
@@ -284,7 +266,7 @@
         "30": {
           "co_movement": [
             {
-              "correlation": 0.759,
+              "correlation": 0.725,
               "sector_id": "memory_semi",
               "sector_name": "메모리반도체"
             }
@@ -304,9 +286,9 @@
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": 0.313,
-              "hit_rate": 0.273,
-              "n_signals": 11,
+              "correlation": 0.329,
+              "hit_rate": 0.2,
+              "n_signals": 10,
               "sector_id": "bio",
               "sector_name": "바이오"
             }
@@ -314,15 +296,7 @@
           "lag_5d": [
             {
               "best_lag": 5,
-              "correlation": 0.318,
-              "hit_rate": 0.5,
-              "n_signals": 12,
-              "sector_id": "furniture",
-              "sector_name": "가구인테리어"
-            },
-            {
-              "best_lag": 5,
-              "correlation": -0.333,
+              "correlation": -0.327,
               "hit_rate": 0.083,
               "n_signals": 12,
               "sector_id": "lng",
@@ -330,8 +304,8 @@
             },
             {
               "best_lag": 5,
-              "correlation": -0.378,
-              "hit_rate": 0.167,
+              "correlation": -0.385,
+              "hit_rate": 0.083,
               "n_signals": 12,
               "sector_id": "construction",
               "sector_name": "건설"
@@ -342,10 +316,10 @@
       },
       "sector_id": "comm_equip",
       "sector_name": "통신장비",
-      "today_score": 73.77
+      "today_score": 67.68
     }
   ],
-  "as_of": "2026-12-03T15:30:00+09:00",
+  "as_of": "2026-12-04T15:30:00+09:00",
   "market_session": "closed",
   "n_observations": 120,
   "note": "데이터 모으는 중 (120/120일). 윈도우별로 점차 의미 있는 신호.",
