@@ -33,13 +33,13 @@
   ],
   "etf_count": 0,
   "fail_reasons": [
-    "fdr StockListing fail: HTTP Error 404: Not Found",
+    "fdr StockListing fail: Failed to load data from http://data.krx.co.kr/comm/bldAttendant/executeForResourceBundle.cmd?baseName=krx.mdc.i18n.component&key=B128.bld",
     "by_ticker KOSPI: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\"",
     "wrapper KOSPI: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\"",
     "by_ticker KOSDAQ: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\"",
     "wrapper KOSDAQ: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\""
   ],
-  "fdr_error": "<HTTPError 404: 'Not Found'>",
+  "fdr_error": "ValueError('Failed to load data from http://data.krx.co.kr/comm/bldAttendant/executeForResourceBundle.cmd?baseName=krx.mdc.i18n.component&key=B128.bld')",
   "pykrx_funcs_present": {
     "get_etf_ohlcv_by_ticker": true,
     "get_market_ohlcv": true,
