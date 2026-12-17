@@ -2,6 +2,115 @@
   "anchor_sectors": [
     {
       "confidence_note": "과거 패턴 기반 가능성 표시. 미래를 보장하지 않습니다.",
+      "macro": "general",
+      "macro_name": "일반산업",
+      "meso": "gen_industrial",
+      "meso_name": "기타 산업·서비스",
+      "predictions_by_window": {
+        "10": {
+          "co_movement": [],
+          "lag_10d": [],
+          "lag_5d": [],
+          "n_observations": 10
+        },
+        "120": {
+          "co_movement": [],
+          "lag_10d": [
+            {
+              "best_lag": 10,
+              "correlation": -0.284,
+              "hit_rate": 0.107,
+              "n_signals": 28,
+              "sector_id": "real_estate",
+              "sector_name": "리츠"
+            }
+          ],
+          "lag_5d": [
+            {
+              "best_lag": 5,
+              "correlation": 0.287,
+              "hit_rate": 0.345,
+              "n_signals": 29,
+              "sector_id": "furniture",
+              "sector_name": "가구인테리어"
+            }
+          ],
+          "n_observations": 120
+        },
+        "15": {
+          "co_movement": [],
+          "lag_10d": [],
+          "lag_5d": [],
+          "n_observations": 15
+        },
+        "30": {
+          "co_movement": [],
+          "lag_10d": [
+            {
+              "best_lag": 10,
+              "correlation": 0.486,
+              "hit_rate": 0.75,
+              "n_signals": 4,
+              "sector_id": "ess",
+              "sector_name": "ESS"
+            },
+            {
+              "best_lag": 10,
+              "correlation": 0.46,
+              "hit_rate": 0.75,
+              "n_signals": 4,
+              "sector_id": "securities",
+              "sector_name": "증권"
+            },
+            {
+              "best_lag": 10,
+              "correlation": 0.458,
+              "hit_rate": 0.75,
+              "n_signals": 4,
+              "sector_id": "paper",
+              "sector_name": "종이"
+            }
+          ],
+          "lag_5d": [
+            {
+              "best_lag": 5,
+              "correlation": -0.483,
+              "hit_rate": 0.0,
+              "n_signals": 6,
+              "sector_id": "cosmetics",
+              "sector_name": "화장품"
+            }
+          ],
+          "n_observations": 30
+        },
+        "5": {
+          "co_movement": [],
+          "lag_10d": [],
+          "lag_5d": [],
+          "n_observations": 5
+        },
+        "60": {
+          "co_movement": [],
+          "lag_10d": [
+            {
+              "best_lag": 10,
+              "correlation": -0.34,
+              "hit_rate": 0.0,
+              "n_signals": 13,
+              "sector_id": "telecom",
+              "sector_name": "통신"
+            }
+          ],
+          "lag_5d": [],
+          "n_observations": 60
+        }
+      },
+      "sector_id": "security",
+      "sector_name": "보안",
+      "today_score": 59.83
+    },
+    {
+      "confidence_note": "과거 패턴 기반 가능성 표시. 미래를 보장하지 않습니다.",
       "macro": "k_cmr",
       "macro_name": "K밸류업",
       "meso": "cmr_other_finance",
@@ -18,19 +127,19 @@
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": 0.368,
-              "hit_rate": 0.385,
-              "n_signals": 26,
+              "correlation": 0.352,
+              "hit_rate": 0.37,
+              "n_signals": 27,
               "sector_id": "furniture",
               "sector_name": "가구인테리어"
             },
             {
               "best_lag": 10,
-              "correlation": -0.253,
-              "hit_rate": 0.115,
-              "n_signals": 26,
-              "sector_id": "security",
-              "sector_name": "보안"
+              "correlation": 0.242,
+              "hit_rate": 0.444,
+              "n_signals": 27,
+              "sector_id": "hotel_tourism",
+              "sector_name": "호텔관광"
             }
           ],
           "lag_5d": [
@@ -56,9 +165,9 @@
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": 0.626,
-              "hit_rate": 0.5,
-              "n_signals": 4,
+              "correlation": 0.518,
+              "hit_rate": 0.4,
+              "n_signals": 5,
               "sector_id": "transport",
               "sector_name": "운송"
             }
@@ -66,11 +175,11 @@
           "lag_5d": [
             {
               "best_lag": 5,
-              "correlation": -0.519,
-              "hit_rate": 0.0,
+              "correlation": 0.477,
+              "hit_rate": 0.2,
               "n_signals": 5,
-              "sector_id": "cosmetics",
-              "sector_name": "화장품"
+              "sector_id": "trading",
+              "sector_name": "종합상사"
             }
           ],
           "n_observations": 30
@@ -86,25 +195,17 @@
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": 0.47,
-              "hit_rate": 0.455,
-              "n_signals": 11,
+              "correlation": 0.441,
+              "hit_rate": 0.417,
+              "n_signals": 12,
               "sector_id": "transport",
               "sector_name": "운송"
             },
             {
               "best_lag": 10,
-              "correlation": 0.356,
-              "hit_rate": 0.455,
-              "n_signals": 11,
-              "sector_id": "furniture",
-              "sector_name": "가구인테리어"
-            },
-            {
-              "best_lag": 10,
-              "correlation": 0.322,
-              "hit_rate": 0.636,
-              "n_signals": 11,
+              "correlation": 0.34,
+              "hit_rate": 0.667,
+              "n_signals": 12,
               "sector_id": "hotel_tourism",
               "sector_name": "호텔관광"
             }
@@ -112,7 +213,7 @@
           "lag_5d": [
             {
               "best_lag": 5,
-              "correlation": -0.416,
+              "correlation": -0.401,
               "hit_rate": 0.077,
               "n_signals": 13,
               "sector_id": "cosmetics",
@@ -124,117 +225,14 @@
       },
       "sector_id": "fintech",
       "sector_name": "핀테크",
-      "today_score": 62.55
-    },
-    {
-      "confidence_note": "과거 패턴 기반 가능성 표시. 미래를 보장하지 않습니다.",
-      "macro": "ai_infra",
-      "macro_name": "AI 인프라",
-      "meso": "ai_network",
-      "meso_name": "네트워크 (광통신·통신장비)",
-      "predictions_by_window": {
-        "10": {
-          "co_movement": [],
-          "lag_10d": [],
-          "lag_5d": [],
-          "n_observations": 10
-        },
-        "120": {
-          "co_movement": [],
-          "lag_10d": [],
-          "lag_5d": [
-            {
-              "best_lag": 5,
-              "correlation": -0.256,
-              "hit_rate": 0.143,
-              "n_signals": 28,
-              "sector_id": "liquid_cooling",
-              "sector_name": "액침냉각"
-            },
-            {
-              "best_lag": 5,
-              "correlation": -0.264,
-              "hit_rate": 0.143,
-              "n_signals": 28,
-              "sector_id": "construction",
-              "sector_name": "건설"
-            }
-          ],
-          "n_observations": 120
-        },
-        "15": {
-          "co_movement": [],
-          "lag_10d": [],
-          "lag_5d": [],
-          "n_observations": 15
-        },
-        "30": {
-          "co_movement": [
-            {
-              "correlation": 0.729,
-              "sector_id": "memory_semi",
-              "sector_name": "메모리반도체"
-            }
-          ],
-          "lag_10d": [],
-          "lag_5d": [
-            {
-              "best_lag": 5,
-              "correlation": 0.662,
-              "hit_rate": 0.667,
-              "n_signals": 6,
-              "sector_id": "fashion",
-              "sector_name": "패션의류"
-            }
-          ],
-          "n_observations": 30
-        },
-        "5": {
-          "co_movement": [],
-          "lag_10d": [],
-          "lag_5d": [],
-          "n_observations": 5
-        },
-        "60": {
-          "co_movement": [
-            {
-              "correlation": 0.641,
-              "sector_id": "memory_semi",
-              "sector_name": "메모리반도체"
-            }
-          ],
-          "lag_10d": [],
-          "lag_5d": [
-            {
-              "best_lag": 5,
-              "correlation": -0.389,
-              "hit_rate": 0.154,
-              "n_signals": 13,
-              "sector_id": "wind",
-              "sector_name": "풍력"
-            },
-            {
-              "best_lag": 5,
-              "correlation": -0.417,
-              "hit_rate": 0.077,
-              "n_signals": 13,
-              "sector_id": "construction",
-              "sector_name": "건설"
-            }
-          ],
-          "n_observations": 60
-        }
-      },
-      "sector_id": "comm_equip",
-      "sector_name": "통신장비",
-      "today_score": 54.27
+      "today_score": 58.96
     },
     {
       "confidence_note": "과거 패턴 기반 가능성 표시. 미래를 보장하지 않습니다.",
       "macro": "general",
       "macro_name": "일반산업",
-      "meso": "gen_materials",
-      "meso_name": "소재 (화학·철강·종이)",
+      "meso": "gen_industrial",
+      "meso_name": "기타 산업·서비스",
       "predictions_by_window": {
         "10": {
           "co_movement": [],
@@ -244,17 +242,33 @@
         },
         "120": {
           "co_movement": [],
-          "lag_10d": [
+          "lag_10d": [],
+          "lag_5d": [
             {
-              "best_lag": 10,
-              "correlation": -0.362,
-              "hit_rate": 0.034,
-              "n_signals": 29,
-              "sector_id": "oil",
-              "sector_name": "정유"
+              "best_lag": 5,
+              "correlation": 0.333,
+              "hit_rate": 0.357,
+              "n_signals": 28,
+              "sector_id": "robotics",
+              "sector_name": "로보틱스"
+            },
+            {
+              "best_lag": 5,
+              "correlation": 0.317,
+              "hit_rate": 0.357,
+              "n_signals": 28,
+              "sector_id": "nuclear",
+              "sector_name": "원전"
+            },
+            {
+              "best_lag": 5,
+              "correlation": 0.307,
+              "hit_rate": 0.5,
+              "n_signals": 28,
+              "sector_id": "display",
+              "sector_name": "디스플레이"
             }
           ],
-          "lag_5d": [],
           "n_observations": 120
         },
         "15": {
@@ -268,22 +282,23 @@
           "lag_10d": [
             {
               "best_lag": 10,
-              "correlation": -0.572,
-              "hit_rate": 0.0,
-              "n_signals": 4,
-              "sector_id": "lng",
-              "sector_name": "LNG에너지"
-            },
-            {
-              "best_lag": 10,
-              "correlation": -0.586,
-              "hit_rate": 0.0,
-              "n_signals": 4,
-              "sector_id": "construction",
-              "sector_name": "건설"
+              "correlation": 0.528,
+              "hit_rate": 0.333,
+              "n_signals": 3,
+              "sector_id": "mining",
+              "sector_name": "비철금속"
             }
           ],
-          "lag_5d": [],
+          "lag_5d": [
+            {
+              "best_lag": 5,
+              "correlation": 0.622,
+              "hit_rate": 0.6,
+              "n_signals": 5,
+              "sector_id": "robotics",
+              "sector_name": "로보틱스"
+            }
+          ],
           "n_observations": 30
         },
         "5": {
@@ -294,42 +309,42 @@
         },
         "60": {
           "co_movement": [],
-          "lag_10d": [
+          "lag_10d": [],
+          "lag_5d": [
             {
-              "best_lag": 10,
-              "correlation": -0.428,
-              "hit_rate": 0.077,
-              "n_signals": 13,
-              "sector_id": "ess",
-              "sector_name": "ESS"
+              "best_lag": 5,
+              "correlation": 0.515,
+              "hit_rate": 0.429,
+              "n_signals": 14,
+              "sector_id": "robotics",
+              "sector_name": "로보틱스"
             },
             {
-              "best_lag": 10,
-              "correlation": -0.469,
-              "hit_rate": 0.154,
-              "n_signals": 13,
-              "sector_id": "lng",
-              "sector_name": "LNG에너지"
+              "best_lag": 5,
+              "correlation": 0.474,
+              "hit_rate": 0.5,
+              "n_signals": 14,
+              "sector_id": "construction",
+              "sector_name": "건설"
             },
             {
-              "best_lag": 10,
-              "correlation": -0.524,
-              "hit_rate": 0.0,
-              "n_signals": 13,
-              "sector_id": "oil",
-              "sector_name": "정유"
+              "best_lag": 5,
+              "correlation": 0.473,
+              "hit_rate": 0.429,
+              "n_signals": 14,
+              "sector_id": "auto",
+              "sector_name": "자동차"
             }
           ],
-          "lag_5d": [],
           "n_observations": 60
         }
       },
-      "sector_id": "paper",
-      "sector_name": "종이",
-      "today_score": 52.65
+      "sector_id": "etc",
+      "sector_name": "기타",
+      "today_score": 50
     }
   ],
-  "as_of": "2026-12-16T15:30:00+09:00",
+  "as_of": "2026-12-17T15:30:00+09:00",
   "market_session": "closed",
   "n_observations": 120,
   "note": "데이터 모으는 중 (120/120일). 윈도우별로 점차 의미 있는 신호.",
