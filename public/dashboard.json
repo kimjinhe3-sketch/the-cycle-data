@@ -3,18 +3,18 @@
     "지수 일별 변동과 섹터 자금유입을 KRX EOD 데이터 기준으로 산출했습니다.",
     "섹터 분류는 사용자 정의 17개 그룹이며, 점수는 종목별 가격강도/거래대금/RSI 를 합산한 0~100 척도입니다."
   ],
-  "as_of": "2026-12-17T15:30:00+09:00",
+  "as_of": "2026-12-18T15:30:00+09:00",
   "foreign_institution_shift": [
     {
-      "change1d": -0.8,
-      "rs5d": 4.07,
+      "change1d": 0.63,
+      "rs5d": 7.72,
       "scores": {
         "breadth": 50.0,
         "catalyst": 0.0,
-        "fatigue": 23.44,
-        "flow": 96.68,
-        "rs": 94.35,
-        "total": 58.96
+        "fatigue": 21.12,
+        "flow": 97.0,
+        "rs": 93.67,
+        "total": 59.18
       },
       "sector": {
         "id": "fintech",
@@ -22,39 +22,19 @@
         "shortName": "핀테크"
       },
       "state": "neutral",
-      "tradingValue": 143299735990,
-      "tradingValueChangePct": -1.28
+      "tradingValue": 110922132810,
+      "tradingValueChangePct": -25.67
     },
     {
-      "change1d": 1.04,
-      "rs5d": -3.12,
-      "scores": {
-        "breadth": 0.0,
-        "catalyst": 0.0,
-        "fatigue": 0.0,
-        "flow": 96.01,
-        "rs": 39.2,
-        "total": 35.76
-      },
-      "sector": {
-        "id": "media",
-        "name": "미디어광고",
-        "shortName": "미디어"
-      },
-      "state": "early",
-      "tradingValue": 10885353350,
-      "tradingValueChangePct": -27.13
-    },
-    {
-      "change1d": 0.31,
-      "rs5d": -3.03,
+      "change1d": -0.32,
+      "rs5d": -1.39,
       "scores": {
         "breadth": 25.0,
         "catalyst": 0.0,
-        "fatigue": 27.92,
-        "flow": 92.69,
-        "rs": 50.83,
-        "total": 39.23
+        "fatigue": 16.35,
+        "flow": 92.33,
+        "rs": 42.33,
+        "total": 38.33
       },
       "sector": {
         "id": "agri_livestock",
@@ -62,39 +42,39 @@
         "shortName": "농축산"
       },
       "state": "early",
-      "tradingValue": 410749225,
-      "tradingValueChangePct": 1.4
+      "tradingValue": 322521140,
+      "tradingValueChangePct": -20.85
     },
     {
-      "change1d": 0.94,
-      "rs5d": -3.88,
+      "change1d": 0.26,
+      "rs5d": -0.68,
       "scores": {
-        "breadth": 0.0,
+        "breadth": 50.0,
         "catalyst": 0.0,
-        "fatigue": 6.93,
-        "flow": 84.39,
-        "rs": 38.21,
-        "total": 31.52
+        "fatigue": 0.0,
+        "flow": 92.0,
+        "rs": 28.0,
+        "total": 41.4
       },
       "sector": {
-        "id": "lng",
-        "name": "LNG에너지",
-        "shortName": "LNG"
+        "id": "media",
+        "name": "미디어광고",
+        "shortName": "미디어"
       },
       "state": "early",
-      "tradingValue": 64053091753,
-      "tradingValueChangePct": -46.48
+      "tradingValue": 11340979060,
+      "tradingValueChangePct": -25.29
     },
     {
-      "change1d": 13.75,
-      "rs5d": 11.52,
+      "change1d": -0.16,
+      "rs5d": 16.21,
       "scores": {
         "breadth": 66.67,
         "catalyst": 33.33,
-        "fatigue": 46.12,
-        "flow": 82.72,
-        "rs": 98.01,
-        "total": 59.83
+        "fatigue": 40.14,
+        "flow": 87.67,
+        "rs": 97.67,
+        "total": 61.86
       },
       "sector": {
         "id": "security",
@@ -102,68 +82,48 @@
         "shortName": "보안"
       },
       "state": "expanding",
-      "tradingValue": 843907309660,
-      "tradingValueChangePct": 88.26
-    }
-  ],
-  "market_session": "closed",
-  "market_summary": {
-    "kosdaq_change_pct": 1.49,
-    "kosdaq_value": 743.46,
-    "kospi_change_pct": 2.26,
-    "kospi_value": 5153.66
-  },
-  "money_flow_sectors": [
-    {
-      "change1d": 13.75,
-      "rs5d": 11.52,
-      "scores": {
-        "breadth": 66.67,
-        "catalyst": 33.33,
-        "fatigue": 46.12,
-        "flow": 82.72,
-        "rs": 98.01,
-        "total": 59.83
-      },
-      "sector": {
-        "id": "security",
-        "name": "보안",
-        "shortName": "보안"
-      },
-      "state": "expanding",
-      "tradingValue": 843907309660,
-      "tradingValueChangePct": 88.26
+      "tradingValue": 604484125630,
+      "tradingValueChangePct": 28.13
     },
     {
-      "change1d": 0.33,
-      "rs5d": -5.63,
+      "change1d": 0.04,
+      "rs5d": -3.82,
       "scores": {
-        "breadth": 0.0,
-        "catalyst": 50.0,
-        "fatigue": 12.77,
-        "flow": 74.42,
-        "rs": 61.13,
-        "total": 40.03
+        "breadth": 25.0,
+        "catalyst": 25.0,
+        "fatigue": 11.38,
+        "flow": 81.33,
+        "rs": 44.33,
+        "total": 39.43
       },
       "sector": {
         "id": "fashion",
         "name": "패션의류",
         "shortName": "패션"
       },
-      "state": "neutral",
-      "tradingValue": 13650296020,
-      "tradingValueChangePct": 84.51
-    },
+      "state": "early",
+      "tradingValue": 10543834930,
+      "tradingValueChangePct": 37.78
+    }
+  ],
+  "market_session": "closed",
+  "market_summary": {
+    "kosdaq_change_pct": 0.47,
+    "kosdaq_value": 746.92,
+    "kospi_change_pct": -0.06,
+    "kospi_value": 5150.48
+  },
+  "money_flow_sectors": [
     {
-      "change1d": 3.89,
-      "rs5d": 0.57,
+      "change1d": 2.59,
+      "rs5d": 4.99,
       "scores": {
-        "breadth": 33.33,
-        "catalyst": 0.0,
-        "fatigue": 9.23,
-        "flow": 38.21,
-        "rs": 20.27,
-        "total": 20.91
+        "breadth": 66.67,
+        "catalyst": 33.33,
+        "fatigue": 11.56,
+        "flow": 64.0,
+        "rs": 30.67,
+        "total": 40.13
       },
       "sector": {
         "id": "furniture",
@@ -171,63 +131,103 @@
         "shortName": "가구"
       },
       "state": "neutral",
-      "tradingValue": 2722341050,
-      "tradingValueChangePct": 72.12
+      "tradingValue": 8868411295,
+      "tradingValueChangePct": 360.88
     },
     {
-      "change1d": -1.7,
-      "rs5d": -7.66,
+      "change1d": 0.42,
+      "rs5d": -4.23,
       "scores": {
-        "breadth": 16.67,
-        "catalyst": 33.33,
-        "fatigue": 0.0,
-        "flow": 58.14,
-        "rs": 26.91,
-        "total": 29.27
+        "breadth": 0.0,
+        "catalyst": 20.0,
+        "fatigue": 9.82,
+        "flow": 72.33,
+        "rs": 46.33,
+        "total": 32.51
       },
       "sector": {
-        "id": "game",
-        "name": "게임",
-        "shortName": "게임"
+        "id": "trading",
+        "name": "종합상사",
+        "shortName": "상사"
       },
-      "state": "neutral",
-      "tradingValue": 84056961080,
-      "tradingValueChangePct": 39.89
+      "state": "early",
+      "tradingValue": 203580113640,
+      "tradingValueChangePct": 72.32
     },
     {
-      "change1d": 1.98,
-      "rs5d": 0.8,
+      "change1d": 2.96,
+      "rs5d": 5.01,
       "scores": {
-        "breadth": 66.67,
-        "catalyst": 33.33,
-        "fatigue": 37.49,
-        "flow": 56.81,
-        "rs": 68.77,
-        "total": 45.88
+        "breadth": 85.71,
+        "catalyst": 71.43,
+        "fatigue": 32.7,
+        "flow": 69.67,
+        "rs": 75.67,
+        "total": 59.5
       },
       "sector": {
-        "id": "home_appliance",
-        "name": "가전",
-        "shortName": "가전"
+        "id": "shipbuilding",
+        "name": "조선",
+        "shortName": "조선"
       },
       "state": "expanding",
-      "tradingValue": 183025018105,
-      "tradingValueChangePct": 39.32
+      "tradingValue": 396171497660,
+      "tradingValueChangePct": 70.24
+    },
+    {
+      "change1d": 0.56,
+      "rs5d": -1.19,
+      "scores": {
+        "breadth": 40.0,
+        "catalyst": 40.0,
+        "fatigue": 0.0,
+        "flow": 68.67,
+        "rs": 35.67,
+        "total": 39.87
+      },
+      "sector": {
+        "id": "lng",
+        "name": "LNG에너지",
+        "shortName": "LNG"
+      },
+      "state": "early",
+      "tradingValue": 191509182048,
+      "tradingValueChangePct": 53.09
+    },
+    {
+      "change1d": 1.27,
+      "rs5d": 0.49,
+      "scores": {
+        "breadth": 54.55,
+        "catalyst": 27.27,
+        "fatigue": 17.29,
+        "flow": 73.67,
+        "rs": 74.0,
+        "total": 51.66
+      },
+      "sector": {
+        "id": "auto",
+        "name": "자동차",
+        "shortName": "자동차"
+      },
+      "state": "neutral",
+      "tradingValue": 736346850760,
+      "tradingValueChangePct": 44.56
     }
   ],
   "source": "pykrx",
   "stale": false,
   "top_sectors": [
     {
-      "change1d": 13.75,
-      "rs5d": 11.52,
+      "change1d": -0.16,
+      "rs5d": 16.21,
       "scores": {
         "breadth": 66.67,
         "catalyst": 33.33,
-        "fatigue": 46.12,
-        "flow": 82.72,
-        "rs": 98.01,
-        "total": 59.83
+        "fatigue": 40.14,
+        "flow": 87.67,
+        "rs": 97.67,
+        "total": 61.86
       },
       "sector": {
         "id": "security",
@@ -235,19 +235,59 @@
         "shortName": "보안"
       },
       "state": "expanding",
-      "tradingValue": 843907309660,
-      "tradingValueChangePct": 88.26
+      "tradingValue": 604484125630,
+      "tradingValueChangePct": 28.13
     },
     {
-      "change1d": -0.8,
-      "rs5d": 4.07,
+      "change1d": 4.75,
+      "rs5d": 7.34,
+      "scores": {
+        "breadth": 85.71,
+        "catalyst": 28.57,
+        "fatigue": 16.89,
+        "flow": 63.67,
+        "rs": 94.33,
+        "total": 61.68
+      },
+      "sector": {
+        "id": "comm_equip",
+        "name": "통신장비",
+        "shortName": "통신장비"
+      },
+      "state": "expanding",
+      "tradingValue": 282141435480,
+      "tradingValueChangePct": 9.92
+    },
+    {
+      "change1d": 2.96,
+      "rs5d": 5.01,
+      "scores": {
+        "breadth": 85.71,
+        "catalyst": 71.43,
+        "fatigue": 32.7,
+        "flow": 69.67,
+        "rs": 75.67,
+        "total": 59.5
+      },
+      "sector": {
+        "id": "shipbuilding",
+        "name": "조선",
+        "shortName": "조선"
+      },
+      "state": "expanding",
+      "tradingValue": 396171497660,
+      "tradingValueChangePct": 70.24
+    },
+    {
+      "change1d": 0.63,
+      "rs5d": 7.72,
       "scores": {
         "breadth": 50.0,
         "catalyst": 0.0,
-        "fatigue": 23.44,
-        "flow": 96.68,
-        "rs": 94.35,
-        "total": 58.96
+        "fatigue": 21.12,
+        "flow": 97.0,
+        "rs": 93.67,
+        "total": 59.18
       },
       "sector": {
         "id": "fintech",
@@ -255,81 +295,41 @@
         "shortName": "핀테크"
       },
       "state": "neutral",
-      "tradingValue": 143299735990,
-      "tradingValueChangePct": -1.28
+      "tradingValue": 110922132810,
+      "tradingValueChangePct": -25.67
     },
     {
-      "change1d": 0.0,
-      "rs5d": 0.0,
+      "change1d": 2.27,
+      "rs5d": 5.95,
       "scores": {
-        "breadth": 50,
-        "catalyst": 50,
-        "fatigue": 50,
-        "flow": 50,
-        "rs": 50,
-        "total": 50
+        "breadth": 83.33,
+        "catalyst": 50.0,
+        "fatigue": 25.49,
+        "flow": 57.0,
+        "rs": 80.33,
+        "total": 56.19
       },
       "sector": {
-        "id": "etc",
-        "name": "기타",
-        "shortName": "기타"
-      },
-      "state": "neutral",
-      "tradingValue": 0,
-      "tradingValueChangePct": 0.0
-    },
-    {
-      "change1d": -0.53,
-      "rs5d": 0.74,
-      "scores": {
-        "breadth": 66.67,
-        "catalyst": 0.0,
-        "fatigue": 3.39,
-        "flow": 57.81,
-        "rs": 69.1,
-        "total": 48.01
-      },
-      "sector": {
-        "id": "medical_device",
-        "name": "의료기기",
-        "shortName": "의료기기"
+        "id": "nuclear",
+        "name": "원전",
+        "shortName": "원전"
       },
       "state": "expanding",
-      "tradingValue": 25584192510,
-      "tradingValueChangePct": -36.97
-    },
-    {
-      "change1d": 2.18,
-      "rs5d": -1.97,
-      "scores": {
-        "breadth": 37.5,
-        "catalyst": 12.5,
-        "fatigue": 28.42,
-        "flow": 74.42,
-        "rs": 78.07,
-        "total": 46.51
-      },
-      "sector": {
-        "id": "ai",
-        "name": "AI",
-        "shortName": "AI"
-      },
-      "state": "neutral",
-      "tradingValue": 821785356480,
-      "tradingValueChangePct": 36.33
+      "tradingValue": 306584359460,
+      "tradingValueChangePct": 26.52
     }
   ],
   "weak_sectors": [
     {
-      "change1d": -1.69,
-      "rs5d": -3.86,
+      "change1d": -0.45,
+      "rs5d": -3.57,
       "scores": {
         "breadth": 0.0,
         "catalyst": 0.0,
         "fatigue": 0.0,
-        "flow": 24.92,
-        "rs": 11.63,
-        "total": 9.72
+        "flow": 7.33,
+        "rs": 6.33,
+        "total": 3.73
       },
       "sector": {
         "id": "entertainment",
@@ -337,39 +337,19 @@
         "shortName": "엔터"
       },
       "state": "watch",
-      "tradingValue": 43791214300,
-      "tradingValueChangePct": -54.72
+      "tradingValue": 37980298150,
+      "tradingValueChangePct": -56.55
     },
     {
-      "change1d": 1.73,
-      "rs5d": -4.98,
-      "scores": {
-        "breadth": 0.0,
-        "catalyst": 0.0,
-        "fatigue": 17.89,
-        "flow": 44.52,
-        "rs": 12.96,
-        "total": 12.33
-      },
-      "sector": {
-        "id": "department",
-        "name": "백화점",
-        "shortName": "백화점"
-      },
-      "state": "neutral",
-      "tradingValue": 42264380000,
-      "tradingValueChangePct": -10.18
-    },
-    {
-      "change1d": -0.35,
-      "rs5d": -4.4,
+      "change1d": -0.46,
+      "rs5d": -3.73,
       "scores": {
         "breadth": 0.0,
         "catalyst": 0.0,
         "fatigue": 0.0,
-        "flow": 45.18,
-        "rs": 3.65,
-        "total": 12.39
+        "flow": 48.33,
+        "rs": 2.67,
+        "total": 12.88
       },
       "sector": {
         "id": "hotel_tourism",
@@ -377,48 +357,68 @@
         "shortName": "호텔"
       },
       "state": "neutral",
-      "tradingValue": 13384286820,
-      "tradingValueChangePct": -49.8
+      "tradingValue": 14356714520,
+      "tradingValueChangePct": -43.94
     },
     {
-      "change1d": 1.92,
-      "rs5d": -0.55,
+      "change1d": -1.46,
+      "rs5d": -4.65,
+      "scores": {
+        "breadth": 20.0,
+        "catalyst": 0.0,
+        "fatigue": 11.12,
+        "flow": 41.33,
+        "rs": 6.67,
+        "total": 14.66
+      },
+      "sector": {
+        "id": "department",
+        "name": "백화점",
+        "shortName": "백화점"
+      },
+      "state": "neutral",
+      "tradingValue": 31712971800,
+      "tradingValueChangePct": -30.56
+    },
+    {
+      "change1d": -0.87,
+      "rs5d": -1.99,
       "scores": {
         "breadth": 0.0,
         "catalyst": 0.0,
         "fatigue": 0.0,
-        "flow": 31.23,
-        "rs": 17.61,
-        "total": 13.09
+        "flow": 40.0,
+        "rs": 23.67,
+        "total": 17.1
       },
       "sector": {
-        "id": "display",
-        "name": "디스플레이",
-        "shortName": "디스플레이"
-      },
-      "state": "watch",
-      "tradingValue": 12180092120,
-      "tradingValueChangePct": -23.49
-    },
-    {
-      "change1d": 0.2,
-      "rs5d": -2.77,
-      "scores": {
-        "breadth": 33.33,
-        "catalyst": 0.0,
-        "fatigue": 28.65,
-        "flow": 39.53,
-        "rs": 13.95,
-        "total": 16.44
-      },
-      "sector": {
-        "id": "telecom",
-        "name": "통신",
-        "shortName": "통신"
+        "id": "environment",
+        "name": "환경",
+        "shortName": "환경"
       },
       "state": "neutral",
-      "tradingValue": 71867847200,
-      "tradingValueChangePct": -41.94
+      "tradingValue": 158782840,
+      "tradingValueChangePct": -43.38
+    },
+    {
+      "change1d": 0.04,
+      "rs5d": -1.02,
+      "scores": {
+        "breadth": 20.0,
+        "catalyst": 0.0,
+        "fatigue": 1.81,
+        "flow": 25.0,
+        "rs": 32.67,
+        "total": 19.78
+      },
+      "sector": {
+        "id": "cement",
+        "name": "시멘트",
+        "shortName": "시멘트"
+      },
+      "state": "watch",
+      "tradingValue": 2848827350,
+      "tradingValueChangePct": -63.85
     }
   ]
 }
