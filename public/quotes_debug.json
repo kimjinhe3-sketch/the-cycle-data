@@ -4,14 +4,19 @@
       "market": "KOSPI",
       "tries": [
         {
-          "err": "KeyError(\"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\")",
+          "cols": [
+            "시가",
+            "고가",
+            "저가",
+            "종가",
+            "거래량",
+            "거래대금",
+            "등락률",
+            "시가총액"
+          ],
           "fn": "by_ticker",
-          "ok": false
-        },
-        {
-          "err": "KeyError(\"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\")",
-          "fn": "wrapper",
-          "ok": false
+          "ok": true,
+          "rows": 934
         }
       ]
     },
@@ -19,26 +24,27 @@
       "market": "KOSDAQ",
       "tries": [
         {
-          "err": "KeyError(\"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\")",
+          "cols": [
+            "시가",
+            "고가",
+            "저가",
+            "종가",
+            "거래량",
+            "거래대금",
+            "등락률",
+            "시가총액"
+          ],
           "fn": "by_ticker",
-          "ok": false
-        },
-        {
-          "err": "KeyError(\"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\")",
-          "fn": "wrapper",
-          "ok": false
+          "ok": true,
+          "rows": 1841
         }
       ]
     }
   ],
-  "etf_count": 0,
-  "fail_reasons": [
-    "by_ticker KOSPI: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\"",
-    "wrapper KOSPI: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\"",
-    "by_ticker KOSDAQ: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\"",
-    "wrapper KOSDAQ: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\""
-  ],
-  "fdr_added": 2882,
+  "etf_count": 1206,
+  "etf_trade_date": "20261224",
+  "fail_reasons": [],
+  "fdr_added": 2883,
   "fdr_cols": {
     "close": "Close",
     "code": "Code",
@@ -52,6 +58,6 @@
     "get_market_ohlcv_by_date": true,
     "get_market_ohlcv_by_ticker": true
   },
-  "quotes_count": 2895,
-  "trade_date": "2026-12-23"
+  "quotes_count": 4090,
+  "trade_date": "2026-12-24"
 }
