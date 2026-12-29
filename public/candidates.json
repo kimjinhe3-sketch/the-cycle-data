@@ -1,10 +1,59 @@
 {
-  "as_of": "2026-12-28T15:30:00+09:00",
+  "as_of": "2026-12-29T15:30:00+09:00",
   "candidates": [
+    {
+      "ai_summary": "태양광 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+      "confidence": "high",
+      "probability": 73.4,
+      "representative_assets": [
+        {
+          "code": "322000",
+          "name": "HD현대에너지솔루션",
+          "sectorIds": [
+            "ess",
+            "solar"
+          ],
+          "type": "stock"
+        },
+        {
+          "code": "010060",
+          "name": "OCI홀딩스",
+          "sectorIds": [
+            "solar"
+          ],
+          "type": "stock"
+        }
+      ],
+      "risks": [
+        {
+          "label": "단기 변동성 확대"
+        },
+        {
+          "label": "글로벌 매크로 변수"
+        }
+      ],
+      "sector_id": "solar",
+      "sector_name": "태양광",
+      "signals": [
+        {
+          "detail": "가격강도 85점",
+          "label": "가격강도 상위"
+        },
+        {
+          "detail": "20일 평균 대비 446%",
+          "label": "거래대금 확장"
+        },
+        {
+          "detail": "외국인/기관 순매수 전환",
+          "label": "수급 전환"
+        }
+      ],
+      "state": "expanding"
+    },
     {
       "ai_summary": "패션의류 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
       "confidence": "high",
-      "probability": 67.7,
+      "probability": 65.8,
       "representative_assets": [
         {
           "code": "383220",
@@ -43,11 +92,11 @@
       "sector_name": "패션의류",
       "signals": [
         {
-          "detail": "가격강도 82점",
+          "detail": "가격강도 80점",
           "label": "가격강도 상위"
         },
         {
-          "detail": "20일 평균 대비 -17%",
+          "detail": "20일 평균 대비 -6%",
           "label": "거래대금 확장"
         },
         {
@@ -60,7 +109,7 @@
     {
       "ai_summary": "방산 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
       "confidence": "medium",
-      "probability": 63.5,
+      "probability": 60.7,
       "representative_assets": [
         {
           "code": "079550",
@@ -107,11 +156,11 @@
       "sector_name": "방산",
       "signals": [
         {
-          "detail": "가격강도 77점",
+          "detail": "가격강도 81점",
           "label": "가격강도 상위"
         },
         {
-          "detail": "20일 평균 대비 -29%",
+          "detail": "20일 평균 대비 41%",
           "label": "거래대금 확장"
         },
         {
@@ -122,97 +171,31 @@
       "state": "expanding"
     },
     {
-      "ai_summary": "자동차 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+      "ai_summary": "철강 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
       "confidence": "medium",
-      "probability": 58.8,
+      "probability": 56.6,
       "representative_assets": [
         {
-          "code": "005380",
-          "name": "현대차",
+          "code": "005490",
+          "name": "POSCO홀딩스",
           "sectorIds": [
-            "auto",
-            "robotics"
+            "steel"
           ],
           "type": "stock"
         },
         {
-          "code": "000270",
-          "name": "기아",
+          "code": "004020",
+          "name": "현대제철",
           "sectorIds": [
-            "auto"
+            "steel"
           ],
           "type": "stock"
         },
         {
-          "code": "012330",
-          "name": "현대모비스",
+          "code": "002240",
+          "name": "고려제강",
           "sectorIds": [
-            "auto",
-            "robotics"
-          ],
-          "type": "stock"
-        },
-        {
-          "code": "091180",
-          "name": "KODEX 자동차",
-          "sectorIds": [
-            "auto"
-          ],
-          "type": "etf"
-        }
-      ],
-      "risks": [
-        {
-          "label": "단기 변동성 확대"
-        },
-        {
-          "label": "글로벌 매크로 변수"
-        }
-      ],
-      "sector_id": "auto",
-      "sector_name": "자동차",
-      "signals": [
-        {
-          "detail": "가격강도 83점",
-          "label": "가격강도 상위"
-        },
-        {
-          "detail": "20일 평균 대비 -2%",
-          "label": "거래대금 확장"
-        },
-        {
-          "detail": "외국인/기관 순매수 전환",
-          "label": "수급 전환"
-        }
-      ],
-      "state": "expanding"
-    },
-    {
-      "ai_summary": "종합상사 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-      "confidence": "medium",
-      "probability": 54.5,
-      "representative_assets": [
-        {
-          "code": "047050",
-          "name": "포스코인터내셔널",
-          "sectorIds": [
-            "trading"
-          ],
-          "type": "stock"
-        },
-        {
-          "code": "001740",
-          "name": "SK네트웍스",
-          "sectorIds": [
-            "trading"
-          ],
-          "type": "stock"
-        },
-        {
-          "code": "001120",
-          "name": "LX인터내셔널",
-          "sectorIds": [
-            "trading"
+            "steel"
           ],
           "type": "stock"
         }
@@ -225,15 +208,15 @@
           "label": "글로벌 매크로 변수"
         }
       ],
-      "sector_id": "trading",
-      "sector_name": "종합상사",
+      "sector_id": "steel",
+      "sector_name": "철강",
       "signals": [
         {
-          "detail": "가격강도 68점",
+          "detail": "가격강도 82점",
           "label": "가격강도 상위"
         },
         {
-          "detail": "20일 평균 대비 -14%",
+          "detail": "20일 평균 대비 -32%",
           "label": "거래대금 확장"
         },
         {
@@ -244,31 +227,32 @@
       "state": "expanding"
     },
     {
-      "ai_summary": "비철금속 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+      "ai_summary": "원전 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
       "confidence": "medium",
-      "probability": 49.6,
+      "probability": 51.9,
       "representative_assets": [
         {
-          "code": "010130",
-          "name": "고려아연",
+          "code": "034020",
+          "name": "두산에너빌리티",
           "sectorIds": [
-            "mining"
+            "nuclear",
+            "lng"
           ],
           "type": "stock"
         },
         {
-          "code": "000670",
-          "name": "영풍",
+          "code": "083650",
+          "name": "비에이치아이",
           "sectorIds": [
-            "mining"
+            "nuclear"
           ],
           "type": "stock"
         },
         {
-          "code": "006260",
-          "name": "LS",
+          "code": "105840",
+          "name": "우진",
           "sectorIds": [
-            "mining"
+            "nuclear"
           ],
           "type": "stock"
         }
@@ -281,15 +265,15 @@
           "label": "글로벌 매크로 변수"
         }
       ],
-      "sector_id": "mining",
-      "sector_name": "비철금속",
+      "sector_id": "nuclear",
+      "sector_name": "원전",
       "signals": [
         {
-          "detail": "가격강도 89점",
+          "detail": "가격강도 84점",
           "label": "가격강도 상위"
         },
         {
-          "detail": "20일 평균 대비 29%",
+          "detail": "20일 평균 대비 -32%",
           "label": "거래대금 확장"
         },
         {
@@ -303,23 +287,31 @@
   "candidates_by_period": {
     "10": [
       {
-        "ai_summary": "정유 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "풍력 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "high",
-        "probability": 65.5,
+        "probability": 79.7,
         "representative_assets": [
           {
-            "code": "096770",
-            "name": "SK이노베이션",
+            "code": "112610",
+            "name": "씨에스윈드",
             "sectorIds": [
-              "oil"
+              "wind"
             ],
             "type": "stock"
           },
           {
-            "code": "010950",
-            "name": "S-Oil",
+            "code": "475150",
+            "name": "SK이터닉스",
             "sectorIds": [
-              "oil"
+              "wind"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "100090",
+            "name": "SK오션플랜트",
+            "sectorIds": [
+              "wind"
             ],
             "type": "stock"
           }
@@ -332,15 +324,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "oil",
-        "sector_name": "정유",
+        "sector_id": "wind",
+        "sector_name": "풍력",
         "signals": [
           {
-            "detail": "가격강도 58점",
+            "detail": "가격강도 76점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "10일 평균 대비 21%",
+            "detail": "10일 평균 대비 141%",
             "label": "거래대금 확장"
           },
           {
@@ -348,12 +340,12 @@
             "label": "수급 전환"
           }
         ],
-        "state": "neutral"
+        "state": "expanding"
       },
       {
         "ai_summary": "태양광 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 56.4,
+        "confidence": "high",
+        "probability": 73.2,
         "representative_assets": [
           {
             "code": "322000",
@@ -385,11 +377,67 @@
         "sector_name": "태양광",
         "signals": [
           {
-            "detail": "가격강도 59점",
+            "detail": "가격강도 91점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "10일 평균 대비 37%",
+            "detail": "10일 평균 대비 446%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "ESS 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 67.1,
+        "representative_assets": [
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "sectorIds": [
+              "ess"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "066970",
+            "name": "엘앤에프",
+            "sectorIds": [
+              "ess"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "305720",
+            "name": "KODEX 2차전지산업",
+            "sectorIds": [
+              "ess"
+            ],
+            "type": "etf"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "ess",
+        "sector_name": "ESS",
+        "signals": [
+          {
+            "detail": "가격강도 61점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "10일 평균 대비 67%",
             "label": "거래대금 확장"
           },
           {
@@ -400,31 +448,31 @@
         "state": "neutral"
       },
       {
-        "ai_summary": "보안 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "환경 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 51.8,
+        "probability": 57.2,
         "representative_assets": [
           {
-            "code": "053800",
-            "name": "안랩",
+            "code": "060150",
+            "name": "인선이엔티",
             "sectorIds": [
-              "security"
+              "environment"
             ],
             "type": "stock"
           },
           {
-            "code": "136540",
-            "name": "윈스테크넷",
+            "code": "067900",
+            "name": "와이엔텍",
             "sectorIds": [
-              "security"
+              "environment"
             ],
             "type": "stock"
           },
           {
-            "code": "131090",
-            "name": "시큐브",
+            "code": "043910",
+            "name": "자연과환경",
             "sectorIds": [
-              "security"
+              "environment"
             ],
             "type": "stock"
           }
@@ -437,15 +485,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "security",
-        "sector_name": "보안",
+        "sector_id": "environment",
+        "sector_name": "환경",
         "signals": [
           {
-            "detail": "가격강도 97점",
+            "detail": "가격강도 52점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "10일 평균 대비 36%",
+            "detail": "10일 평균 대비 194%",
             "label": "거래대금 확장"
           },
           {
@@ -453,34 +501,26 @@
             "label": "수급 전환"
           }
         ],
-        "state": "neutral"
+        "state": "early"
       },
       {
-        "ai_summary": "가구인테리어 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "정유 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 47.0,
+        "probability": 53.1,
         "representative_assets": [
           {
-            "code": "009240",
-            "name": "한샘",
+            "code": "096770",
+            "name": "SK이노베이션",
             "sectorIds": [
-              "furniture"
+              "oil"
             ],
             "type": "stock"
           },
           {
-            "code": "108670",
-            "name": "LX하우시스",
+            "code": "010950",
+            "name": "S-Oil",
             "sectorIds": [
-              "furniture"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "079430",
-            "name": "현대리바트",
-            "sectorIds": [
-              "furniture"
+              "oil"
             ],
             "type": "stock"
           }
@@ -493,71 +533,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "furniture",
-        "sector_name": "가구인테리어",
+        "sector_id": "oil",
+        "sector_name": "정유",
         "signals": [
           {
-            "detail": "가격강도 89점",
+            "detail": "가격강도 61점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "10일 평균 대비 3%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "neutral"
-      },
-      {
-        "ai_summary": "화학 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "low",
-        "probability": 42.1,
-        "representative_assets": [
-          {
-            "code": "011170",
-            "name": "롯데케미칼",
-            "sectorIds": [
-              "chemical"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "298050",
-            "name": "HS효성첨단소재",
-            "sectorIds": [
-              "chemical"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "298000",
-            "name": "효성화학",
-            "sectorIds": [
-              "chemical"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "chemical",
-        "sector_name": "화학",
-        "signals": [
-          {
-            "detail": "가격강도 75점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "10일 평균 대비 9%",
+            "detail": "10일 평균 대비 5%",
             "label": "거래대금 확장"
           },
           {
@@ -572,7 +556,7 @@
       {
         "ai_summary": "보안 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "high",
-        "probability": 79.6,
+        "probability": 80.4,
         "representative_assets": [
           {
             "code": "053800",
@@ -615,7 +599,119 @@
             "label": "가격강도 상위"
           },
           {
-            "detail": "120일 평균 대비 36%",
+            "detail": "120일 평균 대비 40%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "철강 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 69.6,
+        "representative_assets": [
+          {
+            "code": "005490",
+            "name": "POSCO홀딩스",
+            "sectorIds": [
+              "steel"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "004020",
+            "name": "현대제철",
+            "sectorIds": [
+              "steel"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "002240",
+            "name": "고려제강",
+            "sectorIds": [
+              "steel"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "steel",
+        "sector_name": "철강",
+        "signals": [
+          {
+            "detail": "가격강도 82점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "120일 평균 대비 -32%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "엔터테인먼트 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "medium",
+        "probability": 64.8,
+        "representative_assets": [
+          {
+            "code": "352820",
+            "name": "하이브",
+            "sectorIds": [
+              "entertainment"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "035900",
+            "name": "JYP Ent.",
+            "sectorIds": [
+              "entertainment"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "041510",
+            "name": "에스엠",
+            "sectorIds": [
+              "entertainment"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "entertainment",
+        "sector_name": "엔터테인먼트",
+        "signals": [
+          {
+            "detail": "가격강도 79점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "120일 평균 대비 -42%",
             "label": "거래대금 확장"
           },
           {
@@ -627,8 +723,8 @@
       },
       {
         "ai_summary": "통신장비 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "high",
-        "probability": 70.5,
+        "confidence": "medium",
+        "probability": 60.7,
         "representative_assets": [
           {
             "code": "010170",
@@ -671,7 +767,7 @@
             "label": "가격강도 상위"
           },
           {
-            "detail": "120일 평균 대비 -38%",
+            "detail": "120일 평균 대비 -39%",
             "label": "거래대금 확장"
           },
           {
@@ -682,31 +778,31 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "엔터테인먼트 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "핀테크 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 64.4,
+        "probability": 55.2,
         "representative_assets": [
           {
-            "code": "352820",
-            "name": "하이브",
+            "code": "323410",
+            "name": "카카오뱅크",
             "sectorIds": [
-              "entertainment"
+              "fintech"
             ],
             "type": "stock"
           },
           {
-            "code": "035900",
-            "name": "JYP Ent.",
+            "code": "377300",
+            "name": "카카오페이",
             "sectorIds": [
-              "entertainment"
+              "fintech"
             ],
             "type": "stock"
           },
           {
-            "code": "041510",
-            "name": "에스엠",
+            "code": "030190",
+            "name": "NICE평가정보",
             "sectorIds": [
-              "entertainment"
+              "fintech"
             ],
             "type": "stock"
           }
@@ -719,127 +815,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "entertainment",
-        "sector_name": "엔터테인먼트",
+        "sector_id": "fintech",
+        "sector_name": "핀테크",
         "signals": [
           {
-            "detail": "가격강도 78점",
+            "detail": "가격강도 75점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "120일 평균 대비 -33%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "패션의류 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 56.9,
-        "representative_assets": [
-          {
-            "code": "383220",
-            "name": "F&F",
-            "sectorIds": [
-              "fashion"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "093050",
-            "name": "LF",
-            "sectorIds": [
-              "fashion"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "020000",
-            "name": "한섬",
-            "sectorIds": [
-              "fashion"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "fashion",
-        "sector_name": "패션의류",
-        "signals": [
-          {
-            "detail": "가격강도 70점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "120일 평균 대비 -17%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "운송 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 52.7,
-        "representative_assets": [
-          {
-            "code": "003490",
-            "name": "대한항공",
-            "sectorIds": [
-              "transport"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "011200",
-            "name": "HMM",
-            "sectorIds": [
-              "transport"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "086280",
-            "name": "현대글로비스",
-            "sectorIds": [
-              "transport"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "transport",
-        "sector_name": "운송",
-        "signals": [
-          {
-            "detail": "가격강도 90점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "120일 평균 대비 -31%",
+            "detail": "120일 평균 대비 -56%",
             "label": "거래대금 확장"
           },
           {
@@ -852,31 +836,24 @@
     ],
     "15": [
       {
-        "ai_summary": "가구인테리어 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "태양광 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "high",
-        "probability": 69.5,
+        "probability": 80.5,
         "representative_assets": [
           {
-            "code": "009240",
-            "name": "한샘",
+            "code": "322000",
+            "name": "HD현대에너지솔루션",
             "sectorIds": [
-              "furniture"
+              "ess",
+              "solar"
             ],
             "type": "stock"
           },
           {
-            "code": "108670",
-            "name": "LX하우시스",
+            "code": "010060",
+            "name": "OCI홀딩스",
             "sectorIds": [
-              "furniture"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "079430",
-            "name": "현대리바트",
-            "sectorIds": [
-              "furniture"
+              "solar"
             ],
             "type": "stock"
           }
@@ -889,15 +866,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "furniture",
-        "sector_name": "가구인테리어",
+        "sector_id": "solar",
+        "sector_name": "태양광",
         "signals": [
           {
-            "detail": "가격강도 84점",
+            "detail": "가격강도 89점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "15일 평균 대비 3%",
+            "detail": "15일 평균 대비 446%",
             "label": "거래대금 확장"
           },
           {
@@ -908,259 +885,33 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "비철금속 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 63.5,
-        "representative_assets": [
-          {
-            "code": "010130",
-            "name": "고려아연",
-            "sectorIds": [
-              "mining"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "000670",
-            "name": "영풍",
-            "sectorIds": [
-              "mining"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "006260",
-            "name": "LS",
-            "sectorIds": [
-              "mining"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "mining",
-        "sector_name": "비철금속",
-        "signals": [
-          {
-            "detail": "가격강도 74점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "15일 평균 대비 29%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "화학 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 59.3,
-        "representative_assets": [
-          {
-            "code": "011170",
-            "name": "롯데케미칼",
-            "sectorIds": [
-              "chemical"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "298050",
-            "name": "HS효성첨단소재",
-            "sectorIds": [
-              "chemical"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "298000",
-            "name": "효성화학",
-            "sectorIds": [
-              "chemical"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "chemical",
-        "sector_name": "화학",
-        "signals": [
-          {
-            "detail": "가격강도 84점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "15일 평균 대비 9%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "시멘트 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 55.0,
-        "representative_assets": [
-          {
-            "code": "300720",
-            "name": "한일시멘트",
-            "sectorIds": [
-              "cement"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "038500",
-            "name": "삼표시멘트",
-            "sectorIds": [
-              "cement"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "183190",
-            "name": "아세아시멘트",
-            "sectorIds": [
-              "cement"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "cement",
-        "sector_name": "시멘트",
-        "signals": [
-          {
-            "detail": "가격강도 67점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "15일 평균 대비 2%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "철강 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 50.8,
-        "representative_assets": [
-          {
-            "code": "005490",
-            "name": "POSCO홀딩스",
-            "sectorIds": [
-              "steel"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "004020",
-            "name": "현대제철",
-            "sectorIds": [
-              "steel"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "002240",
-            "name": "고려제강",
-            "sectorIds": [
-              "steel"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "steel",
-        "sector_name": "철강",
-        "signals": [
-          {
-            "detail": "가격강도 86점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "15일 평균 대비 -22%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      }
-    ],
-    "20": [
-      {
-        "ai_summary": "패션의류 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "ESS 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "high",
-        "probability": 67.7,
+        "probability": 71.1,
         "representative_assets": [
           {
-            "code": "383220",
-            "name": "F&F",
+            "code": "006400",
+            "name": "삼성SDI",
             "sectorIds": [
-              "fashion"
+              "ess"
             ],
             "type": "stock"
           },
           {
-            "code": "093050",
-            "name": "LF",
+            "code": "066970",
+            "name": "엘앤에프",
             "sectorIds": [
-              "fashion"
+              "ess"
             ],
             "type": "stock"
           },
           {
-            "code": "020000",
-            "name": "한섬",
+            "code": "305720",
+            "name": "KODEX 2차전지산업",
             "sectorIds": [
-              "fashion"
+              "ess"
             ],
-            "type": "stock"
+            "type": "etf"
           }
         ],
         "risks": [
@@ -1171,15 +922,71 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "fashion",
-        "sector_name": "패션의류",
+        "sector_id": "ess",
+        "sector_name": "ESS",
         "signals": [
           {
             "detail": "가격강도 82점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "20일 평균 대비 -17%",
+            "detail": "15일 평균 대비 67%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "풍력 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 65.9,
+        "representative_assets": [
+          {
+            "code": "112610",
+            "name": "씨에스윈드",
+            "sectorIds": [
+              "wind"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "475150",
+            "name": "SK이터닉스",
+            "sectorIds": [
+              "wind"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "100090",
+            "name": "SK오션플랜트",
+            "sectorIds": [
+              "wind"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "wind",
+        "sector_name": "풍력",
+        "signals": [
+          {
+            "detail": "가격강도 77점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "15일 평균 대비 141%",
             "label": "거래대금 확장"
           },
           {
@@ -1192,7 +999,7 @@
       {
         "ai_summary": "방산 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 63.5,
+        "probability": 54.6,
         "representative_assets": [
           {
             "code": "079550",
@@ -1239,11 +1046,11 @@
         "sector_name": "방산",
         "signals": [
           {
-            "detail": "가격강도 77점",
+            "detail": "가격강도 76점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "20일 평균 대비 -29%",
+            "detail": "15일 평균 대비 41%",
             "label": "거래대금 확장"
           },
           {
@@ -1254,41 +1061,202 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "자동차 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "화학 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 58.8,
+        "probability": 48.9,
         "representative_assets": [
           {
-            "code": "005380",
-            "name": "현대차",
+            "code": "011170",
+            "name": "롯데케미칼",
             "sectorIds": [
-              "auto",
-              "robotics"
+              "chemical"
             ],
             "type": "stock"
           },
           {
-            "code": "000270",
-            "name": "기아",
+            "code": "298050",
+            "name": "HS효성첨단소재",
             "sectorIds": [
-              "auto"
+              "chemical"
             ],
             "type": "stock"
           },
           {
-            "code": "012330",
-            "name": "현대모비스",
+            "code": "298000",
+            "name": "효성화학",
             "sectorIds": [
-              "auto",
-              "robotics"
+              "chemical"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "chemical",
+        "sector_name": "화학",
+        "signals": [
+          {
+            "detail": "가격강도 80점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "15일 평균 대비 -2%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      }
+    ],
+    "20": [
+      {
+        "ai_summary": "태양광 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 73.4,
+        "representative_assets": [
+          {
+            "code": "322000",
+            "name": "HD현대에너지솔루션",
+            "sectorIds": [
+              "ess",
+              "solar"
             ],
             "type": "stock"
           },
           {
-            "code": "091180",
-            "name": "KODEX 자동차",
+            "code": "010060",
+            "name": "OCI홀딩스",
             "sectorIds": [
-              "auto"
+              "solar"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "solar",
+        "sector_name": "태양광",
+        "signals": [
+          {
+            "detail": "가격강도 85점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "20일 평균 대비 446%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "패션의류 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 65.8,
+        "representative_assets": [
+          {
+            "code": "383220",
+            "name": "F&F",
+            "sectorIds": [
+              "fashion"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "093050",
+            "name": "LF",
+            "sectorIds": [
+              "fashion"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "020000",
+            "name": "한섬",
+            "sectorIds": [
+              "fashion"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "fashion",
+        "sector_name": "패션의류",
+        "signals": [
+          {
+            "detail": "가격강도 80점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "20일 평균 대비 -6%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "방산 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "medium",
+        "probability": 60.7,
+        "representative_assets": [
+          {
+            "code": "079550",
+            "name": "LIG디펜스앤에어로스페이스",
+            "sectorIds": [
+              "defense"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "012450",
+            "name": "한화에어로스페이스",
+            "sectorIds": [
+              "defense"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "064350",
+            "name": "현대로템",
+            "sectorIds": [
+              "defense"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "449450",
+            "name": "PLUS K방산",
+            "sectorIds": [
+              "defense"
             ],
             "type": "etf"
           }
@@ -1301,15 +1269,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "auto",
-        "sector_name": "자동차",
+        "sector_id": "defense",
+        "sector_name": "방산",
         "signals": [
           {
-            "detail": "가격강도 83점",
+            "detail": "가격강도 81점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "20일 평균 대비 -2%",
+            "detail": "20일 평균 대비 41%",
             "label": "거래대금 확장"
           },
           {
@@ -1320,31 +1288,31 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "종합상사 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "철강 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 54.5,
+        "probability": 56.6,
         "representative_assets": [
           {
-            "code": "047050",
-            "name": "포스코인터내셔널",
+            "code": "005490",
+            "name": "POSCO홀딩스",
             "sectorIds": [
-              "trading"
+              "steel"
             ],
             "type": "stock"
           },
           {
-            "code": "001740",
-            "name": "SK네트웍스",
+            "code": "004020",
+            "name": "현대제철",
             "sectorIds": [
-              "trading"
+              "steel"
             ],
             "type": "stock"
           },
           {
-            "code": "001120",
-            "name": "LX인터내셔널",
+            "code": "002240",
+            "name": "고려제강",
             "sectorIds": [
-              "trading"
+              "steel"
             ],
             "type": "stock"
           }
@@ -1357,15 +1325,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "trading",
-        "sector_name": "종합상사",
+        "sector_id": "steel",
+        "sector_name": "철강",
         "signals": [
           {
-            "detail": "가격강도 68점",
+            "detail": "가격강도 82점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "20일 평균 대비 -14%",
+            "detail": "20일 평균 대비 -32%",
             "label": "거래대금 확장"
           },
           {
@@ -1376,31 +1344,32 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "비철금속 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "원전 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 49.6,
+        "probability": 51.9,
         "representative_assets": [
           {
-            "code": "010130",
-            "name": "고려아연",
+            "code": "034020",
+            "name": "두산에너빌리티",
             "sectorIds": [
-              "mining"
+              "nuclear",
+              "lng"
             ],
             "type": "stock"
           },
           {
-            "code": "000670",
-            "name": "영풍",
+            "code": "083650",
+            "name": "비에이치아이",
             "sectorIds": [
-              "mining"
+              "nuclear"
             ],
             "type": "stock"
           },
           {
-            "code": "006260",
-            "name": "LS",
+            "code": "105840",
+            "name": "우진",
             "sectorIds": [
-              "mining"
+              "nuclear"
             ],
             "type": "stock"
           }
@@ -1413,15 +1382,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "mining",
-        "sector_name": "비철금속",
+        "sector_id": "nuclear",
+        "sector_name": "원전",
         "signals": [
           {
-            "detail": "가격강도 89점",
+            "detail": "가격강도 84점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "20일 평균 대비 29%",
+            "detail": "20일 평균 대비 -32%",
             "label": "거래대금 확장"
           },
           {
@@ -1434,9 +1403,65 @@
     ],
     "30": [
       {
+        "ai_summary": "패션의류 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 71.8,
+        "representative_assets": [
+          {
+            "code": "383220",
+            "name": "F&F",
+            "sectorIds": [
+              "fashion"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "093050",
+            "name": "LF",
+            "sectorIds": [
+              "fashion"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "020000",
+            "name": "한섬",
+            "sectorIds": [
+              "fashion"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "fashion",
+        "sector_name": "패션의류",
+        "signals": [
+          {
+            "detail": "가격강도 71점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "30일 평균 대비 -6%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
         "ai_summary": "보안 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "high",
-        "probability": 71.6,
+        "probability": 66.5,
         "representative_assets": [
           {
             "code": "053800",
@@ -1479,7 +1504,64 @@
             "label": "가격강도 상위"
           },
           {
-            "detail": "30일 평균 대비 36%",
+            "detail": "30일 평균 대비 40%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "원전 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "medium",
+        "probability": 60.7,
+        "representative_assets": [
+          {
+            "code": "034020",
+            "name": "두산에너빌리티",
+            "sectorIds": [
+              "nuclear",
+              "lng"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "083650",
+            "name": "비에이치아이",
+            "sectorIds": [
+              "nuclear"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "105840",
+            "name": "우진",
+            "sectorIds": [
+              "nuclear"
+            ],
+            "type": "stock"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "nuclear",
+        "sector_name": "원전",
+        "signals": [
+          {
+            "detail": "가격강도 80점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "30일 평균 대비 -32%",
             "label": "거래대금 확장"
           },
           {
@@ -1491,8 +1573,8 @@
       },
       {
         "ai_summary": "통신장비 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "high",
-        "probability": 65.4,
+        "confidence": "medium",
+        "probability": 56.5,
         "representative_assets": [
           {
             "code": "010170",
@@ -1531,11 +1613,11 @@
         "sector_name": "통신장비",
         "signals": [
           {
-            "detail": "가격강도 93점",
+            "detail": "가격강도 92점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "30일 평균 대비 -38%",
+            "detail": "30일 평균 대비 -39%",
             "label": "거래대금 확장"
           },
           {
@@ -1548,7 +1630,7 @@
       {
         "ai_summary": "방산 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 59.7,
+        "probability": 52.0,
         "representative_assets": [
           {
             "code": "079550",
@@ -1599,129 +1681,7 @@
             "label": "가격강도 상위"
           },
           {
-            "detail": "30일 평균 대비 -29%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "패션의류 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 54.8,
-        "representative_assets": [
-          {
-            "code": "383220",
-            "name": "F&F",
-            "sectorIds": [
-              "fashion"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "093050",
-            "name": "LF",
-            "sectorIds": [
-              "fashion"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "020000",
-            "name": "한섬",
-            "sectorIds": [
-              "fashion"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "fashion",
-        "sector_name": "패션의류",
-        "signals": [
-          {
-            "detail": "가격강도 83점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "30일 평균 대비 -17%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "자동차 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 50.5,
-        "representative_assets": [
-          {
-            "code": "005380",
-            "name": "현대차",
-            "sectorIds": [
-              "auto",
-              "robotics"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "000270",
-            "name": "기아",
-            "sectorIds": [
-              "auto"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "012330",
-            "name": "현대모비스",
-            "sectorIds": [
-              "auto",
-              "robotics"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "091180",
-            "name": "KODEX 자동차",
-            "sectorIds": [
-              "auto"
-            ],
-            "type": "etf"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "auto",
-        "sector_name": "자동차",
-        "signals": [
-          {
-            "detail": "가격강도 84점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "30일 평균 대비 -2%",
+            "detail": "30일 평균 대비 41%",
             "label": "거래대금 확장"
           },
           {
@@ -1734,23 +1694,31 @@
     ],
     "5": [
       {
-        "ai_summary": "정유 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "풍력 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "high",
-        "probability": 70.2,
+        "probability": 81.7,
         "representative_assets": [
           {
-            "code": "096770",
-            "name": "SK이노베이션",
+            "code": "112610",
+            "name": "씨에스윈드",
             "sectorIds": [
-              "oil"
+              "wind"
             ],
             "type": "stock"
           },
           {
-            "code": "010950",
-            "name": "S-Oil",
+            "code": "475150",
+            "name": "SK이터닉스",
             "sectorIds": [
-              "oil"
+              "wind"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "100090",
+            "name": "SK오션플랜트",
+            "sectorIds": [
+              "wind"
             ],
             "type": "stock"
           }
@@ -1763,15 +1731,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "oil",
-        "sector_name": "정유",
+        "sector_id": "wind",
+        "sector_name": "풍력",
         "signals": [
           {
-            "detail": "가격강도 76점",
+            "detail": "가격강도 84점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "5일 평균 대비 21%",
+            "detail": "5일 평균 대비 141%",
             "label": "거래대금 확장"
           },
           {
@@ -1782,33 +1750,33 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "보안 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 61.9,
+        "ai_summary": "ESS 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 76.2,
         "representative_assets": [
           {
-            "code": "053800",
-            "name": "안랩",
+            "code": "006400",
+            "name": "삼성SDI",
             "sectorIds": [
-              "security"
+              "ess"
             ],
             "type": "stock"
           },
           {
-            "code": "136540",
-            "name": "윈스테크넷",
+            "code": "066970",
+            "name": "엘앤에프",
             "sectorIds": [
-              "security"
+              "ess"
             ],
             "type": "stock"
           },
           {
-            "code": "131090",
-            "name": "시큐브",
+            "code": "305720",
+            "name": "KODEX 2차전지산업",
             "sectorIds": [
-              "security"
+              "ess"
             ],
-            "type": "stock"
+            "type": "etf"
           }
         ],
         "risks": [
@@ -1819,15 +1787,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "security",
-        "sector_name": "보안",
+        "sector_id": "ess",
+        "sector_name": "ESS",
         "signals": [
           {
-            "detail": "가격강도 90점",
+            "detail": "가격강도 80점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "5일 평균 대비 36%",
+            "detail": "5일 평균 대비 67%",
             "label": "거래대금 확장"
           },
           {
@@ -1835,12 +1803,12 @@
             "label": "수급 전환"
           }
         ],
-        "state": "neutral"
+        "state": "expanding"
       },
       {
         "ai_summary": "태양광 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 51.2,
+        "confidence": "high",
+        "probability": 70.7,
         "representative_assets": [
           {
             "code": "322000",
@@ -1872,11 +1840,11 @@
         "sector_name": "태양광",
         "signals": [
           {
-            "detail": "가격강도 44점",
+            "detail": "가격강도 97점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "5일 평균 대비 37%",
+            "detail": "5일 평균 대비 446%",
             "label": "거래대금 확장"
           },
           {
@@ -1884,34 +1852,26 @@
             "label": "수급 전환"
           }
         ],
-        "state": "early"
+        "state": "expanding"
       },
       {
-        "ai_summary": "화학 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "정유 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 45.5,
+        "probability": 63.3,
         "representative_assets": [
           {
-            "code": "011170",
-            "name": "롯데케미칼",
+            "code": "096770",
+            "name": "SK이노베이션",
             "sectorIds": [
-              "chemical"
+              "oil"
             ],
             "type": "stock"
           },
           {
-            "code": "298050",
-            "name": "HS효성첨단소재",
+            "code": "010950",
+            "name": "S-Oil",
             "sectorIds": [
-              "chemical"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "298000",
-            "name": "효성화학",
-            "sectorIds": [
-              "chemical"
+              "oil"
             ],
             "type": "stock"
           }
@@ -1924,15 +1884,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "chemical",
-        "sector_name": "화학",
+        "sector_id": "oil",
+        "sector_name": "정유",
         "signals": [
           {
-            "detail": "가격강도 66점",
+            "detail": "가격강도 73점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "5일 평균 대비 9%",
+            "detail": "5일 평균 대비 5%",
             "label": "거래대금 확장"
           },
           {
@@ -1940,34 +1900,34 @@
             "label": "수급 전환"
           }
         ],
-        "state": "neutral"
+        "state": "expanding"
       },
       {
-        "ai_summary": "엔터테인먼트 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "low",
-        "probability": 41.3,
+        "ai_summary": "환경 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "medium",
+        "probability": 53.5,
         "representative_assets": [
           {
-            "code": "352820",
-            "name": "하이브",
+            "code": "060150",
+            "name": "인선이엔티",
             "sectorIds": [
-              "entertainment"
+              "environment"
             ],
             "type": "stock"
           },
           {
-            "code": "035900",
-            "name": "JYP Ent.",
+            "code": "067900",
+            "name": "와이엔텍",
             "sectorIds": [
-              "entertainment"
+              "environment"
             ],
             "type": "stock"
           },
           {
-            "code": "041510",
-            "name": "에스엠",
+            "code": "043910",
+            "name": "자연과환경",
             "sectorIds": [
-              "entertainment"
+              "environment"
             ],
             "type": "stock"
           }
@@ -1980,15 +1940,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "entertainment",
-        "sector_name": "엔터테인먼트",
+        "sector_id": "environment",
+        "sector_name": "환경",
         "signals": [
           {
-            "detail": "가격강도 56점",
+            "detail": "가격강도 62점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "5일 평균 대비 -33%",
+            "detail": "5일 평균 대비 194%",
             "label": "거래대금 확장"
           },
           {
@@ -2003,7 +1963,7 @@
       {
         "ai_summary": "보안 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "high",
-        "probability": 76.1,
+        "probability": 74.2,
         "representative_assets": [
           {
             "code": "053800",
@@ -2046,7 +2006,7 @@
             "label": "가격강도 상위"
           },
           {
-            "detail": "60일 평균 대비 36%",
+            "detail": "60일 평균 대비 40%",
             "label": "거래대금 확장"
           },
           {
@@ -2057,31 +2017,31 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "패션의류 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 64.3,
+        "ai_summary": "철강 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "high",
+        "probability": 65.6,
         "representative_assets": [
           {
-            "code": "383220",
-            "name": "F&F",
+            "code": "005490",
+            "name": "POSCO홀딩스",
             "sectorIds": [
-              "fashion"
+              "steel"
             ],
             "type": "stock"
           },
           {
-            "code": "093050",
-            "name": "LF",
+            "code": "004020",
+            "name": "현대제철",
             "sectorIds": [
-              "fashion"
+              "steel"
             ],
             "type": "stock"
           },
           {
-            "code": "020000",
-            "name": "한섬",
+            "code": "002240",
+            "name": "고려제강",
             "sectorIds": [
-              "fashion"
+              "steel"
             ],
             "type": "stock"
           }
@@ -2094,11 +2054,77 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "fashion",
-        "sector_name": "패션의류",
+        "sector_id": "steel",
+        "sector_name": "철강",
         "signals": [
           {
-            "detail": "가격강도 81점",
+            "detail": "가격강도 68점",
+            "label": "가격강도 상위"
+          },
+          {
+            "detail": "60일 평균 대비 -32%",
+            "label": "거래대금 확장"
+          },
+          {
+            "detail": "외국인/기관 순매수 전환",
+            "label": "수급 전환"
+          }
+        ],
+        "state": "expanding"
+      },
+      {
+        "ai_summary": "AI 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "confidence": "medium",
+        "probability": 60.5,
+        "representative_assets": [
+          {
+            "code": "017670",
+            "name": "SK텔레콤",
+            "sectorIds": [
+              "telecom",
+              "ai"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "064400",
+            "name": "LG씨엔에스",
+            "sectorIds": [
+              "ai"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "035420",
+            "name": "NAVER",
+            "sectorIds": [
+              "ai"
+            ],
+            "type": "stock"
+          },
+          {
+            "code": "139260",
+            "name": "TIGER 200IT",
+            "sectorIds": [
+              "memory_semi",
+              "ai"
+            ],
+            "type": "etf"
+          }
+        ],
+        "risks": [
+          {
+            "label": "단기 변동성 확대"
+          },
+          {
+            "label": "글로벌 매크로 변수"
+          }
+        ],
+        "sector_id": "ai",
+        "sector_name": "AI",
+        "signals": [
+          {
+            "detail": "가격강도 77점",
             "label": "가격강도 상위"
           },
           {
@@ -2115,7 +2141,7 @@
       {
         "ai_summary": "로보틱스 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 59.0,
+        "probability": 56.1,
         "representative_assets": [
           {
             "code": "005380",
@@ -2156,11 +2182,11 @@
         "sector_name": "로보틱스",
         "signals": [
           {
-            "detail": "가격강도 80점",
+            "detail": "가격강도 83점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "60일 평균 대비 -1%",
+            "detail": "60일 평균 대비 -20%",
             "label": "거래대금 확장"
           },
           {
@@ -2171,31 +2197,31 @@
         "state": "expanding"
       },
       {
-        "ai_summary": "통신장비 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
+        "ai_summary": "종이 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
         "confidence": "medium",
-        "probability": 54.5,
+        "probability": 50.5,
         "representative_assets": [
           {
-            "code": "010170",
-            "name": "대한광통신",
+            "code": "009200",
+            "name": "무림페이퍼",
             "sectorIds": [
-              "comm_equip"
+              "paper"
             ],
             "type": "stock"
           },
           {
-            "code": "115440",
-            "name": "우리넷",
+            "code": "002310",
+            "name": "아세아제지",
             "sectorIds": [
-              "comm_equip"
+              "paper"
             ],
             "type": "stock"
           },
           {
-            "code": "056360",
-            "name": "코위버",
+            "code": "004540",
+            "name": "깨끗한나라",
             "sectorIds": [
-              "comm_equip"
+              "paper"
             ],
             "type": "stock"
           }
@@ -2208,71 +2234,15 @@
             "label": "글로벌 매크로 변수"
           }
         ],
-        "sector_id": "comm_equip",
-        "sector_name": "통신장비",
+        "sector_id": "paper",
+        "sector_name": "종이",
         "signals": [
           {
-            "detail": "가격강도 87점",
+            "detail": "가격강도 71점",
             "label": "가격강도 상위"
           },
           {
-            "detail": "60일 평균 대비 -38%",
-            "label": "거래대금 확장"
-          },
-          {
-            "detail": "외국인/기관 순매수 전환",
-            "label": "수급 전환"
-          }
-        ],
-        "state": "expanding"
-      },
-      {
-        "ai_summary": "핀테크 섹터가 최근 거래대금/가격강도 측면에서 강세 국면.",
-        "confidence": "medium",
-        "probability": 50.1,
-        "representative_assets": [
-          {
-            "code": "323410",
-            "name": "카카오뱅크",
-            "sectorIds": [
-              "fintech"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "377300",
-            "name": "카카오페이",
-            "sectorIds": [
-              "fintech"
-            ],
-            "type": "stock"
-          },
-          {
-            "code": "030190",
-            "name": "NICE평가정보",
-            "sectorIds": [
-              "fintech"
-            ],
-            "type": "stock"
-          }
-        ],
-        "risks": [
-          {
-            "label": "단기 변동성 확대"
-          },
-          {
-            "label": "글로벌 매크로 변수"
-          }
-        ],
-        "sector_id": "fintech",
-        "sector_name": "핀테크",
-        "signals": [
-          {
-            "detail": "가격강도 79점",
-            "label": "가격강도 상위"
-          },
-          {
-            "detail": "60일 평균 대비 -56%",
+            "detail": "60일 평균 대비 -80%",
             "label": "거래대금 확장"
           },
           {
